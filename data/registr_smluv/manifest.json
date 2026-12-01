@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-30T13:43:41.122312+00:00",
+  "updated_at": "2026-12-01T21:05:15.829797+00:00",
   "publisher_ico": "00275905",
   "filter_version": "city-party-v2",
   "history_from": "2016-07",
   "recent_months": 2,
   "batch_size": 12,
-  "dump_count_considered": 125,
+  "dump_count_considered": 126,
   "downloaded_this_run": 2,
   "records_total": 110,
   "history_complete": true,
   "selected_this_run": [
-    "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "processed_dumps": {
     "https://data.smlouvy.gov.cz/dump_2016_07.xml": "",
@@ -138,6 +138,7 @@
     "https://data.smlouvy.gov.cz/dump_2026_06.xml": "",
     "https://data.smlouvy.gov.cz/dump_2026_07.xml": "",
     "https://data.smlouvy.gov.cz/dump_2026_08.xml": "",
-    "https://data.smlouvy.gov.cz/dump_2026_11.xml": ""
+    "https://data.smlouvy.gov.cz/dump_2026_11.xml": "",
+    "https://data.smlouvy.gov.cz/dump_2026_12.xml": ""
   }
 }
