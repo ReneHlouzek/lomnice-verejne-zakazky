@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:16:21Z",
+  "updated_at": "2026-12-11T19:39:17Z",
   "pages_checked": 35,
   "declared_documents": 90,
   "documents_discovered": 53,
@@ -114,7 +114,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/obnova-mvn-technolen-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
