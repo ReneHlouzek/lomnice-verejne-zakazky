@@ -8,15 +8,15 @@
     "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
     "supplier_ico": null,
     "identifiers": [
-      "P25V00007778"
+      "P25V00006718"
     ],
     "lifecycle": {
       "events": [
         {
-          "date": "2025-09-04",
+          "date": "2025-07-22",
           "type": "tender",
           "source": "vhodne-uverejneni",
-          "source_id": "P25V00007778",
+          "source_id": "P25V00006718",
           "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
           "price": null
         }
@@ -34,8 +34,8 @@
       "reason": "Zdrojový text obsahuje přímou zmínku o veřejné zakázce, výběru nebo zadávacím řízení."
     },
     "dates": {
-      "first_observed": "2025-09-04",
-      "last_observed": "2025-09-04"
+      "first_observed": "2025-07-22",
+      "last_observed": "2025-07-22"
     },
     "financial": {
       "observed_prices": [],
@@ -46,13 +46,19 @@
       "expected_to_contract_ratio": null
     },
     "procurement": {
-      "procedures": [],
-      "regimes": [],
+      "procedures": [
+        "zjednodušené podlimitní řízení"
+      ],
+      "regimes": [
+        "Podlimitní"
+      ],
       "funded": false,
       "known_addenda_numbers": []
     },
     "verification": {
-      "levels": [],
+      "levels": [
+        "official_xml"
+      ],
       "project_registry_ids": [],
       "detail_verified_sources": 0
     },
@@ -64,69 +70,134 @@
   },
   "sources": [
     {
-      "source_file": "data/sources/vhodne-uverejneni/vu-000010.json",
-      "source_id": "P25V00007778",
+      "source_file": "data/sources/vhodne-uverejneni/vu-000009.json",
+      "source_id": "P25V00006718",
       "record": {
         "source": "vhodne-uverejneni",
-        "source_id": "P25V00007778",
-        "procurement_id": "P25V00007778",
-        "source_url": "https://www.vhodne-uverejneni.cz/zakazka/nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-1",
+        "source_id": "P25V00006718",
+        "procurement_id": "P25V00006718",
+        "source_url": "https://www.vhodne-uverejneni.cz/zakazka/nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy",
         "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
         "buyer_ico": "00275905",
         "supplier_ico": null,
         "supplier_name": null,
-        "date": "2025-09-04",
+        "date": "2025-07-22",
         "price": null,
         "expected_value": null,
         "price_vat_included": null,
         "status": "zakázka byla zrušena (Vyhodnocování)",
         "type": "tender",
-        "procurement_regime": null,
-        "procurement_procedure": null,
-        "procurement_type": null,
-        "outcome": null,
-        "description": null,
-        "cpv": [],
-        "offer_deadline": null,
+        "procurement_regime": "Podlimitní",
+        "procurement_procedure": "zjednodušené podlimitní řízení",
+        "procurement_type": "stavební práce",
+        "outcome": "Uzavření jednorázové smlouvy",
+        "description": "Předmět veřejné zakázky s názvem Nemocnice následné péče Lomnice nad Popelkou – investice a opravy se skládá ze 3 částí: o Část 1 - Přístavba spojovací chodby, demoliční práce a stavební úpravy souvisejících stavebních objektů, o Část 2 – Exteriér před spojovací chodbou (úprava zahrady), o Část 3 - Stavební úprava terasy budovy č.p. 440. Prohlídka místa plnění se uskuteční dne 11. května 2026 ve 10,30 hodin se schůzkou zúčastněných před budovou čp. 440, ul. Komenského, Lomnice nad Popelkou.",
+        "cpv": [
+          "45000000"
+        ],
+        "offer_deadline": "2026-05-25T09:00:00+02:00",
         "contract_signed_date": null,
         "award_date": null,
-        "participant_count": null,
-        "bid_count": null,
+        "participant_count": 0,
+        "bid_count": 0,
         "funded": null,
         "grant_id": null,
         "project_registry_id": null,
         "known_addenda_numbers": [],
-        "document_count": null,
-        "verification_level": null,
+        "document_count": 9,
+        "verification_level": "official_xml",
         "official_xml_available": false,
         "verified_web": false,
         "verified_at": null,
-        "verification_source": null,
-        "xml_documents": [],
-        "xml_file": null,
+        "verification_source": "PVU XMLdataVZ",
+        "xml_documents": [
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852455",
+            "label": "Písemná zpráva zadavatele"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852456",
+            "label": "Ostatní"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852457",
+            "label": "Výzva"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852458",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852459",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852460",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852461",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852462",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          },
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3852463",
+            "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
+          }
+        ],
+        "xml_file": "data/xml/20260110_20260916.xml",
         "raw": {
           "source": "vhodne-uverejneni",
-          "source_id": "P25V00007778",
-          "procurement_id": "P25V00007778",
-          "source_url": "https://www.vhodne-uverejneni.cz/zakazka/nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-1",
+          "source_id": "P25V00006718",
+          "procurement_id": "P25V00006718",
+          "source_url": "https://www.vhodne-uverejneni.cz/zakazka/nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy",
           "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
           "buyer_ico": "00275905",
           "supplier_ico": null,
           "supplier_name": null,
-          "date": "2025-09-04",
+          "date": "2025-07-22",
           "price": null,
           "status": "zakázka byla zrušena (Vyhodnocování)",
           "type": "tender"
         },
-        "_source_file": "data/sources/vhodne-uverejneni/vu-000010.json"
+        "_source_file": "data/sources/vhodne-uverejneni/vu-000009.json"
       }
     }
   ],
   "analysis": {
     "schema_version": 4,
     "project_id": "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0025",
-    "signal_count": 1,
+    "signal_count": 3,
     "signals": [
+      {
+        "code": "participant_count",
+        "level": "info",
+        "message": "Ve zdrojových datech je uveden počet účastníků: 0.",
+        "evidence": [
+          {
+            "type": "participant_count",
+            "values": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "code": "bid_count",
+        "level": "info",
+        "message": "Ve zdrojových datech je uveden počet nabídek: 0.",
+        "evidence": [
+          {
+            "type": "bid_count",
+            "values": [
+              0
+            ]
+          }
+        ]
+      },
       {
         "code": "single_source",
         "level": "info",
@@ -136,11 +207,11 @@
     ],
     "timeline": [
       {
-        "date": "2025-09-04",
+        "date": "2025-07-22",
         "event": "tender",
         "price_semantics": "unspecified_source_amount",
         "source": "vhodne-uverejneni",
-        "source_id": "P25V00007778",
+        "source_id": "P25V00006718",
         "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
         "price": null,
         "deadline": null
@@ -161,17 +232,22 @@
       "source_count": 1,
       "supplier_count": 0,
       "price_values": [],
-      "declared_document_counts": [],
-      "declared_document_count": 0,
+      "declared_document_counts": [
+        {
+          "value": 9,
+          "source_id": "P25V00006718"
+        }
+      ],
+      "declared_document_count": 9,
       "date_values": [
-        "2025-09-04"
+        "2025-07-22"
       ],
       "document_count": 0,
-      "document_coverage_gap": 0,
+      "document_coverage_gap": 9,
       "deadline_observations": 0,
       "expected_value_observations": 0,
-      "participant_observations": 0,
-      "bid_observations": 0
+      "participant_observations": 1,
+      "bid_observations": 1
     },
     "methodology": "Signals are descriptive checks only; they do not establish wrongdoing or causality. They identify differences worth checking and retain source provenance."
   }
