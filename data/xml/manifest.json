@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-18T09:40:59.790615+00:00",
+  "retrieved_at": "2026-12-19T09:14:17.899309+00:00",
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/mesto-lomnice-nad-popelkou",
   "windows": [
     {
@@ -76,11 +76,15 @@
     },
     {
       "from": "2026-01-10",
-      "to": "2026-12-18",
-      "url": "https://www.vhodne-uverejneni.cz/profil/mesto-lomnice-nad-popelkou/XMLdataVZ?od=10012026&do=18122026",
-      "status": "unavailable"
+      "to": "2026-12-19",
+      "url": "https://www.vhodne-uverejneni.cz/profil/mesto-lomnice-nad-popelkou/XMLdataVZ?od=10012026&do=19122026",
+      "status": "ok",
+      "method": "curl-ipv4",
+      "sha256": "d9cc64f4980573649a38f0ca60fb1176c3f9affe947859f988d49a32488b9929",
+      "bytes": 100297,
+      "file": "data/xml/20260110_20261219.xml"
     }
   ],
-  "successful_windows": 0,
+  "successful_windows": 1,
   "note": "PVU access from GitHub Actions is best-effort. Unavailable windows do not fail the workflow."
 }

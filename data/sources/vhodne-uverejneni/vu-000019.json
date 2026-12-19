@@ -30,7 +30,7 @@
   "grant_id": "CZ.06.04.01/00/23_087/0004757",
   "project_registry_id": null,
   "known_addenda_numbers": [],
-  "document_count": 14,
+  "document_count": 18,
   "verification_level": "official_xml",
   "official_xml_available": true,
   "verified_web": false,
@@ -38,63 +38,79 @@
   "verification_source": "https://www.vhodne-uverejneni.cz/zakazka/modernizace-uceben-zus-dodavky",
   "xml_documents": [
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+      "label": "Výše skutečně uhrazené ceny za plnění VZ"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+      "label": "Výše skutečně uhrazené ceny za plnění VZ"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+      "label": "Výše skutečně uhrazené ceny za plnění VZ"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+      "label": "Výše skutečně uhrazené ceny za plnění VZ"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
       "label": "Smlouva, její změny a dodatky"
     }
   ],
-  "xml_file": "data/xml/20260110_20260916.xml",
+  "xml_file": "data/xml/20260110_20261219.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00001385",
@@ -126,65 +142,81 @@
     "participant_count": 2,
     "bid_count": 2,
     "price_vat_included": 3223831.92,
-    "document_count": 14,
+    "document_count": 18,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml"
+    "xml_file": "data/xml/20260110_20261219.xml"
   }
 }

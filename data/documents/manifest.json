@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T09:53:26Z",
+  "updated_at": "2026-12-19T09:23:52Z",
   "pages_checked": 35,
   "declared_documents": 90,
-  "documents_discovered": 53,
-  "documents_downloaded": 53,
-  "documents_text_extracted": 53,
+  "documents_discovered": 105,
+  "documents_downloaded": 104,
+  "documents_text_extracted": 55,
   "records": [
     {
       "source": "vhodne-uverejneni",
@@ -14,7 +14,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -24,7 +24,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -34,7 +34,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -44,7 +44,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -54,7 +54,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -64,7 +64,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -74,7 +74,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -84,7 +84,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -94,7 +94,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -104,7 +104,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -114,7 +114,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -124,7 +124,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -134,7 +134,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -144,7 +144,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -154,7 +154,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -164,7 +164,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -174,7 +174,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -184,7 +184,7 @@
       "document_count_declared": 6,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -194,7 +194,7 @@
       "document_count_declared": 10,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -228,6 +228,50 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26-REG-105575/002.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 3,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933834",
+          "sha256": "c4ee9be3a356a57132278f3d22376729953bd0c91e9df8cda3cc37ee2e8bda56",
+          "bytes": 20321,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 4,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933835",
+          "sha256": "eaeb1ceeccd4898478dcee7a76cd74e609b0dbb65af849a7cd47a6fb8409b566",
+          "bytes": 22180,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 5,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933836",
+          "sha256": "992961bcdb2f1c49b69238e80d4410e844836e4abd49d1259debb9a99084015a",
+          "bytes": 20271,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 6,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933837",
+          "sha256": "810d4f335e4e16af2398962499c75ca29867756e0966fba374fc05e5b94b9486",
+          "bytes": 20269,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -252,6 +296,50 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00001118/001.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 2,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957913",
+          "sha256": "eeaec0514c0d73929400925b922f8a956714dd585285ed4956c39df02854642e",
+          "bytes": 20291,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 3,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957914",
+          "sha256": "c00de7299f52ced501377c6db0d92cf23bee90d39067c9327507af54b1554003",
+          "bytes": 20265,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 4,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957915",
+          "sha256": "350bbd3bdee6ca78f2d17951e4dfa83546c0c799da53c43a4396e0327e140aba",
+          "bytes": 20267,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 5,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957916",
+          "sha256": "996b96c204fdf5f30fd1b3a01b53189a0a10263548aac753e435025837d6ac45",
+          "bytes": 20264,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -354,6 +442,105 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00001385/007.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 8,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+          "sha256": "50ca0ee0698c0b779c316214aaca4193fdd022853fec9eda7812e45505e23d08",
+          "bytes": 20187,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 9,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+          "sha256": "79a7f14cf7e2f6b7e17269b687969d879040e077a500f14d0201f9f2536db5f7",
+          "bytes": 20189,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 10,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
+          "sha256": "7213fb8315a4f22954f92ffd8cd9d4a8943595ddebec1903f6078bf20cb39452",
+          "bytes": 22769,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 11,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
+          "sha256": "7caa137913048fbb017e4af5e99264f6f4630c8730d9aed119db3dcdd000cd82",
+          "bytes": 22159,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 12,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
+          "sha256": "8c53a9d7c06152b0fdc1e300bd40e6cd5c78e78a0430f88ce121fe9a60f0ff38",
+          "bytes": 20172,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 13,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
+          "sha256": "c4572932d5d4b0b0bbe28a4a7f35ebe305dbb3c8cbebfdeb108244a085befb7d",
+          "bytes": 20171,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 14,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
+          "sha256": "579923ec62d72402e791de5fe3847e6d75b666c7a56f35da2d4695ff9cc7061f",
+          "bytes": 20174,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 15,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
+          "sha256": "50a68d4ec4953a5450806a63fd0c76fe93e68296c9c813d64d07e27ababc44f8",
+          "bytes": 20156,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 16,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
+          "sha256": "34567e1d6cf767fc869e41227b3158b7755225195a64a8fb7fe02489b8f233a5",
+          "bytes": 20156,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -664,6 +851,270 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00002162/023.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 24,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962680",
+          "sha256": "c4c2b9718e98cdc921eb3ef3ef8e9c3cb6cef88ac1590afe60f8eb9e37d28761",
+          "bytes": 20101,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 25,
+          "label": "Písemná zpráva zadavatele",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962681",
+          "sha256": "05ea83ea7020d2653c68fb20cad2dc25dc8383c0d0755c06766c86f4fb0e74de",
+          "bytes": 20127,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 26,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962682",
+          "sha256": "150163f5a210dd4f9b24c88e23582d6f588bda4ee2ff110d7bde3c1f6b3b4fd8",
+          "bytes": 20110,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 27,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962683",
+          "sha256": "dd548185960a467d8d136b6a3bbb2ffac7df5919562b8634120b835b97cf68ee",
+          "bytes": 20133,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 28,
+          "label": "Oznámení o výběru nejvhodnější nabídky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962684",
+          "sha256": "a6621753c54d7c0615cc7efce7e8572f388fb335277f145843ad59d21a4d1c04",
+          "bytes": 20160,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 29,
+          "label": "Oznámení o výběru nejvhodnější nabídky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962685",
+          "sha256": "145241ee91ca532002d84dc2aa3f24313886839788a2936fb3e5e4121c750fe3",
+          "bytes": 20166,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 30,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962686",
+          "sha256": "f1ea20283c4a76afe53966c609c233c1769557ef0383b4cc418ebb798b16ec44",
+          "bytes": 20159,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 31,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962687",
+          "sha256": "c5150f40e764dc41f1f776e6e8690e787e281800b39bf9a5e745ba2f3ccd5b8a",
+          "bytes": 20148,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 32,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962688",
+          "sha256": "c6c540eb602e7693fc307ae696d905ddcbc69939c065ca4f717d757412fadc70",
+          "bytes": 20174,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 33,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962689",
+          "sha256": "5c05b1e64c3ca0a1175a730109174dc3304bf830b60079c20f54d9127c5f3ad4",
+          "bytes": 20168,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 34,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962690",
+          "sha256": "774b1b1663f8b7b8d70f1f493caa5833a02e683071b16b2ee6d6b8240e5aa240",
+          "bytes": 20180,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 35,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962691",
+          "sha256": "185adaa0edbe14030547a8d65a71df59fd94edaf6e307d28746bf22030453721",
+          "bytes": 20194,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 36,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962692",
+          "sha256": "fe6a1dbb07d19fd33e5e10dab120b4fd525876f827b5a718e8b64d97052f72f5",
+          "bytes": 20148,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 37,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962693",
+          "sha256": "f9cc33398358a4592e5c61da436a10bd9c7612614cadd0afb86c029cb6ffe852",
+          "bytes": 20174,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 38,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962694",
+          "sha256": "a29510f01a8dc234bc0d89876a60f817bc72a4767a6eaa47564762c173bd083b",
+          "bytes": 20170,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 39,
+          "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962695",
+          "sha256": "cde477c550f545d47446c735f5b5471046f109473e49f2339eff03a1b1b91efc",
+          "bytes": 20216,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 40,
+          "label": "Výzva",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962696",
+          "sha256": "b964c3f418cada8eb692465b13f736becaca487fcdd9747adf31b407fbb490f5",
+          "bytes": 20103,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 41,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962697",
+          "sha256": "8587b05d5840b8b55b31d2528c19573fe1e301668881f47eb9bce9f6d78c6c85",
+          "bytes": 20161,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 42,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962698",
+          "sha256": "b5d2ffc37a38f441657e74302672b83f397d59bc838dcc710abba0e49dcb5745",
+          "bytes": 20175,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 43,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962699",
+          "sha256": "6b5762aec71a84370f37d5aa36c94563a27ca0e47e6ede5cc92166a2235a622b",
+          "bytes": 20171,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 44,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962700",
+          "sha256": "c4b04ef519cae1ab44c394668aa55f2e33a12b586014e97e6f4b276aac2dacbc",
+          "bytes": 20207,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 45,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962701",
+          "sha256": "b013b98847b6f7c8a795a46174c22f5a43bdcb4f07db7e4722abcf5efd01709f",
+          "bytes": 20186,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 46,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962702",
+          "sha256": "b6f04f34ef57eb81ca71caee17c3295bceb7db9c89fdcf9f0d01285d86704972",
+          "bytes": 20165,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 47,
+          "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962703",
+          "sha256": "ed584d61da6284c528bb1fa8e156a4fb6fb96183bdaf48cc8d4633334aacfa17",
+          "bytes": 20148,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -701,6 +1152,40 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00002405/002.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 3,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957924",
+          "sha256": "6becc4ebd4b16fe6af8f7ec19d4306da053de63c1df342ea19bedebf7c8096dd",
+          "bytes": 20295,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 4,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957926",
+          "sha256": "0fc9ca6ff0e1d4a11181f60b296c7db4b68fa10f9a1a39fb5518648d8cecbd8a",
+          "bytes": 5833,
+          "content_type": "text/plain; charset=utf-8",
+          "transport": "jina",
+          "text_available": true,
+          "text_chars": 5643,
+          "text_file": "data/documents/P26V00002405/004.txt"
+        },
+        {
+          "index": 5,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957927",
+          "sha256": "0599b8db40c4fe124622db3d6eb54b8b75aa4fc1fc819e4b18dd01b00dd7b4ff",
+          "bytes": 20293,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -879,6 +1364,35 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00003724/003.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 4,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931345",
+          "sha256": "8b280ca635d9f22dd4cea8d018b8a791d3beb4f676b06c98932fe221a880d799",
+          "bytes": 22282,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 5,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931346",
+          "status": "download_error",
+          "error": "document unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+        },
+        {
+          "index": 6,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931347",
+          "sha256": "c88d7af4521a647f6a0f7be28ec332627631650e6c7f5681c01bf5395bfe0aa4",
+          "bytes": 20239,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -940,6 +1454,29 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00004399/001.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 2,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942904",
+          "sha256": "14e48fd3ce3016fd290b93cd29eb01eb0c11e1ac8ebcbf542d433d385acca951",
+          "bytes": 1726,
+          "content_type": "text/plain; charset=utf-8",
+          "transport": "jina",
+          "text_available": true,
+          "text_chars": 1679,
+          "text_file": "data/documents/P26V00004399/002.txt"
+        },
+        {
+          "index": 3,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942905",
+          "sha256": "a64efe8380e0b97af6ded44ed150f51c079b68dc16dc56e7bf86449e213ccf30",
+          "bytes": 20386,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -977,6 +1514,39 @@
           "text_chars": 1679,
           "text_file": "data/documents/P26V00004533/002.txt",
           "status": "retained_from_previous_run"
+        },
+        {
+          "index": 3,
+          "label": "Výše skutečně uhrazené ceny za plnění VZ",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918707",
+          "sha256": "cd0324066e6e3b60cde57e23d7d43b5343158a8e691fa6ae07ee042bb8e03f56",
+          "bytes": 20296,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 4,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918708",
+          "sha256": "82a6c3a02ad18a623305aaf53cee797b34c885d1650d8d2c3d5a00348b2ee8a6",
+          "bytes": 20229,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
+        },
+        {
+          "index": 5,
+          "label": "Smlouva, její změny a dodatky",
+          "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918709",
+          "sha256": "438dc4899f2d615a9bde3bf8d7b1506c4a7b1ea3ea7b3ff37e3ab23cf473f0d8",
+          "bytes": 20254,
+          "content_type": "text/html; charset=UTF-8",
+          "transport": "direct",
+          "text_available": false,
+          "text_chars": 0
         }
       ],
       "status": "ok",
@@ -990,7 +1560,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -1000,7 +1570,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -1034,7 +1604,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     },
     {
       "source": "vhodne-uverejneni",
@@ -1054,7 +1624,7 @@
       "document_count_declared": 15,
       "documents": [],
       "status": "page_error",
-      "error": "VU page unavailable via direct and proxy fallbacks: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=8)"
+      "error": "unbalanced parenthesis at position 11"
     }
   ],
   "note": "Archives public document metadata and extracted PDF text. Original binaries are not committed; inaccessible documents are retained in the manifest as errors."

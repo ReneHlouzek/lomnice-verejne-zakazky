@@ -1,0 +1,248 @@
+{
+  "id": "p-dodavka-elektricke-energie-vo-v-roce-2027-0022",
+  "title": "Dodávka elektrické energie VO v roce 2027",
+  "buyer_ico": "00275905",
+  "status": "unclassified",
+  "project_type": "other",
+  "canonical": {
+    "title": "Dodávka elektrické energie VO v roce 2027",
+    "supplier_ico": "60193492",
+    "identifiers": [
+      "P26V00006738"
+    ],
+    "lifecycle": {
+      "events": [
+        {
+          "date": "2026-11-05",
+          "type": "source_record",
+          "source": "vhodne-uverejneni",
+          "source_id": "P26V00006738",
+          "title": "Dodávka elektrické energie VO v roce 2027",
+          "price": 517547.25
+        }
+      ],
+      "event_count": 1,
+      "type_counts": {
+        "source_record": 1
+      },
+      "dominant_type": "source_record"
+    },
+    "project_type": "other",
+    "procurement_signal": {
+      "level": "likely",
+      "label": "Pravděpodobně souvisí se zakázkou",
+      "reason": "Název/předmět odpovídá investiční dodávce, stavebním pracím nebo jiné běžné zadavatelské dodávce; způsob výběru dodavatele z tohoto záznamu sám o sobě neplyne."
+    },
+    "dates": {
+      "first_observed": "2026-11-05",
+      "last_observed": "2026-11-05"
+    },
+    "financial": {
+      "observed_prices": [],
+      "observed_vat_included_prices": [
+        517547.25
+      ],
+      "expected_values": [],
+      "initial_contract_price": null,
+      "latest_observed_price": null,
+      "expected_to_contract_ratio": null
+    },
+    "procurement": {
+      "procedures": [
+        "přímé zadání"
+      ],
+      "regimes": [
+        "Veřejné zakázky malého rozsahu"
+      ],
+      "funded": false,
+      "known_addenda_numbers": []
+    },
+    "verification": {
+      "levels": [
+        "official_xml"
+      ],
+      "project_registry_ids": [],
+      "detail_verified_sources": 0
+    },
+    "source_count": 1,
+    "source_types": [
+      "vhodne-uverejneni"
+    ],
+    "record_count": 1
+  },
+  "sources": [
+    {
+      "source_file": "data/sources/vhodne-uverejneni/vu-000079.json",
+      "source_id": "P26V00006738",
+      "record": {
+        "source": "vhodne-uverejneni",
+        "source_id": "P26V00006738",
+        "procurement_id": "P26V00006738",
+        "source_url": null,
+        "title": "Dodávka elektrické energie VO v roce 2027",
+        "buyer_ico": "00275905",
+        "supplier_ico": "60193492",
+        "supplier_name": "Pražská plynárenská, a.s.",
+        "date": "2026-11-05",
+        "price": 517547.25,
+        "expected_value": null,
+        "price_vat_included": 517547.25,
+        "status": "dokončen",
+        "type": "dodávky",
+        "procurement_regime": "Veřejné zakázky malého rozsahu",
+        "procurement_procedure": "přímé zadání",
+        "procurement_type": "dodávky",
+        "outcome": "vybraný dodavatel",
+        "description": "Dodávka elektrické energie pro odběrná místa VO v roce 2027",
+        "cpv": [
+          "09000000"
+        ],
+        "offer_deadline": "2026-11-05T11:17:00+01:00",
+        "contract_signed_date": null,
+        "award_date": null,
+        "participant_count": 3,
+        "bid_count": 3,
+        "funded": null,
+        "grant_id": null,
+        "project_registry_id": null,
+        "known_addenda_numbers": [],
+        "document_count": 1,
+        "verification_level": "official_xml",
+        "official_xml_available": true,
+        "verified_web": false,
+        "verified_at": null,
+        "verification_source": "PVU XMLdataVZ",
+        "xml_documents": [
+          {
+            "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942985",
+            "label": "Smlouva, její změny a dodatky"
+          }
+        ],
+        "xml_file": "data/xml/20260110_20261219.xml",
+        "raw": {
+          "source_id": "P26V00006738",
+          "procurement_id": "P26V00006738",
+          "title": "Dodávka elektrické energie VO v roce 2027",
+          "date": "2026-11-05T11:17:02+01:00",
+          "type": "dodávky",
+          "procurement_type": "dodávky",
+          "procurement_regime": "Veřejné zakázky malého rozsahu",
+          "procurement_procedure": "přímé zadání",
+          "status": "dokončen",
+          "description": "Dodávka elektrické energie pro odběrná místa VO v roce 2027",
+          "cpv": [
+            "09000000"
+          ],
+          "offer_deadline": "2026-11-05T11:17:00+01:00",
+          "participant_count": 3,
+          "bid_count": 3,
+          "supplier_ico": "60193492",
+          "supplier_name": "Pražská plynárenská, a.s.",
+          "price_vat_included": 517547.25,
+          "price": 517547.25,
+          "outcome": "vybraný dodavatel",
+          "document_count": 1,
+          "xml_documents": [
+            {
+              "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942985",
+              "label": "Smlouva, její změny a dodatky"
+            }
+          ],
+          "xml_file": "data/xml/20260110_20261219.xml",
+          "verified_web": true,
+          "verification_level": "official_xml",
+          "verification_source": "PVU XMLdataVZ"
+        },
+        "_source_file": "data/sources/vhodne-uverejneni/vu-000079.json"
+      }
+    }
+  ],
+  "analysis": {
+    "schema_version": 4,
+    "project_id": "p-dodavka-elektricke-energie-vo-v-roce-2027-0022",
+    "signal_count": 3,
+    "signals": [
+      {
+        "code": "participant_count",
+        "level": "info",
+        "message": "Ve zdrojových datech je uveden počet účastníků: 3.",
+        "evidence": [
+          {
+            "type": "participant_count",
+            "values": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "code": "bid_count",
+        "level": "info",
+        "message": "Ve zdrojových datech je uveden počet nabídek: 3.",
+        "evidence": [
+          {
+            "type": "bid_count",
+            "values": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "code": "single_source",
+        "level": "info",
+        "message": "Projekt je zatím doložen pouze jedním zdrojovým záznamem.",
+        "evidence": []
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-05",
+        "event": "source_record",
+        "price_semantics": "unspecified_source_amount",
+        "source": "vhodne-uverejneni",
+        "source_id": "P26V00006738",
+        "title": "Dodávka elektrické energie VO v roce 2027",
+        "price": 517547.25,
+        "deadline": null
+      }
+    ],
+    "financial": {
+      "baseline_price": null,
+      "current_observed_price": 517547.25,
+      "absolute_change": null,
+      "percent_change": null,
+      "observed_prices": [
+        517547.25
+      ],
+      "addendum_count": 0,
+      "observed_addenda_count": 0,
+      "declared_addenda_count": 0,
+      "declared_only_addenda_count": 0
+    },
+    "metrics": {
+      "source_count": 1,
+      "supplier_count": 1,
+      "price_values": [
+        517547.25
+      ],
+      "declared_document_counts": [
+        {
+          "value": 1,
+          "source_id": "P26V00006738"
+        }
+      ],
+      "declared_document_count": 1,
+      "date_values": [
+        "2026-11-05"
+      ],
+      "document_count": 0,
+      "document_coverage_gap": 1,
+      "deadline_observations": 0,
+      "expected_value_observations": 0,
+      "participant_observations": 1,
+      "bid_observations": 1
+    },
+    "methodology": "Signals are descriptive checks only; they do not establish wrongdoing or causality. They identify differences worth checking and retain source provenance."
+  }
+}

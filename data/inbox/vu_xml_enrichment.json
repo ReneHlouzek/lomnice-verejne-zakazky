@@ -8,7 +8,7 @@
     "procurement_type": "stavební práce",
     "procurement_regime": "Veřejné zakázky malého rozsahu",
     "procurement_procedure": "přímé zadání",
-    "status": "dokončen",
+    "status": "ukončeno plnění",
     "description": "Sanace vlhkého zdiva sklepních prostor čp. 886 v Lomnice nad Popelkou. Součástí realizace je izolace zdiva, injektáž, drenáž, kanalizace, dlažba.",
     "cpv": [
       "45000000"
@@ -21,14 +21,26 @@
     "price_vat_included": 2876767.31,
     "price": 2876767.31,
     "outcome": "vybraný dodavatel",
-    "document_count": 1,
+    "document_count": 4,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3768270",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957913",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957914",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957915",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957916",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -55,18 +67,22 @@
     "price_vat_included": 1228150.0,
     "price": 1228150.0,
     "outcome": "vybraný dodavatel",
-    "document_count": 2,
+    "document_count": 3,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811452",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957924",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811453",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957926",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957927",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -132,7 +148,7 @@
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -159,14 +175,18 @@
     "price_vat_included": 1953762.88,
     "price": 1953762.88,
     "outcome": "vybraný dodavatel",
-    "document_count": 1,
+    "document_count": 2,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3865358",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942904",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942905",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -193,102 +213,106 @@
     "price_vat_included": 8549584.12,
     "price": 8549584.12,
     "outcome": "vybraný dodavatel",
-    "document_count": 23,
+    "document_count": 24,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868297",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962680",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962681",
         "label": "Písemná zpráva zadavatele"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868298",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962682",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868299",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962683",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868300",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962684",
         "label": "Oznámení o výběru nejvhodnější nabídky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868301",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962685",
         "label": "Oznámení o výběru nejvhodnější nabídky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868302",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962686",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868303",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962687",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868304",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962688",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868305",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962689",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868306",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962690",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868307",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962691",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868308",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962692",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868309",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962693",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868310",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962694",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868311",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962695",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868312",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962696",
         "label": "Výzva"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868313",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962697",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868314",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962698",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868315",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962699",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868316",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962700",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868317",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962701",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868318",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962702",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868319",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962703",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -302,7 +326,7 @@
     "procurement_type": "stavební práce",
     "procurement_regime": "Veřejné zakázky malého rozsahu",
     "procurement_procedure": "přímé zadání",
-    "status": "dokončen",
+    "status": "ukončeno plnění",
     "description": "Modernizace datové infrastruktury objektu ZUŠ Lomnice nad Popelkou",
     "cpv": [
       "32581000"
@@ -315,18 +339,22 @@
     "price_vat_included": 1579478.99,
     "price": 1579478.99,
     "outcome": "vybraný dodavatel",
-    "document_count": 2,
+    "document_count": 3,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3869219",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918707",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918708",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3869220",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918709",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -340,7 +368,7 @@
     "procurement_type": "stavební práce",
     "procurement_regime": "Veřejné zakázky malého rozsahu",
     "procurement_procedure": "přímé zadání",
-    "status": "dokončen",
+    "status": "ukončeno plnění",
     "description": "Předmětem  veřejné zakázky Lesní cesta „Stránsko“ je rekonstrukce lesní cesty Stránsko v délce 796 metrů s úpravou parametrů lesní cesty na 2L 4,0/20.\nPředmět realizace se nachází mezi obcemi Stružinec, Želechy a velkolomem Koštálov. Začátek lesní cesty dle PD (km 0,000) se nachází na východním okraji obce Stružinec, odbočením z cesty spojující Stružinec s obcí Želechy. Trasa směruje přibližně severním směrem. Prochází lesními porosty v přímých úsecích, pouze se dvěma směrovými oblouky menších poloměrů v km 0,045 a 0,300. Končí výjezdem na polní cestu vedoucí po okraji lesního porostu v lokalitě Stránsko (km 0,796).\nV trase jsou řešeny sjezdy, 2 výhybny, svodnice a čištění propustu. Podkladní vrstvy budou z hrubé štěrkodrti a tříděného kameniva. Krycí vrstva je navržena z drobné štěrkodrti zavibrované do podkladního kameniva a s doplňujícím podrcením drobným kamenivem se zavibrováním. Podkladní a krycí vrstvy vozovky budou z kameniva drceného bez živičného pojiva. V km 0,285-0,310 vpravo a km 0,670-0,695 vpravo budou zpevněny výhybny.",
     "cpv": [
       "45233223"
@@ -353,14 +381,22 @@
     "price_vat_included": 2745470.75,
     "price": 2745470.75,
     "outcome": "vybraný dodavatel",
-    "document_count": 1,
+    "document_count": 3,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3870133",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3953829",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3953835",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3953836",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -390,19 +426,19 @@
     "document_count": 3,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3884804",
-        "label": "Výše skutečně uhrazené ceny za plnění VZ"
-      },
-      {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3884805",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931345",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3884806",
-        "label": "Výzva"
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931346",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931347",
+        "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -429,66 +465,82 @@
     "price_vat_included": 3223831.92,
     "price": 3223831.92,
     "outcome": "vybraný dodavatel",
-    "document_count": 14,
+    "document_count": 18,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895761",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931163",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895762",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895763",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895764",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895765",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895766",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3895767",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -502,7 +554,7 @@
     "procurement_type": "stavební práce",
     "procurement_regime": "Veřejné zakázky malého rozsahu",
     "procurement_procedure": "přímé zadání",
-    "status": "dokončen",
+    "status": "ukončeno plnění",
     "description": "Stavební úpravy spojené s výměnou oken v 1. a 2. NP, opravy omítek a elektroinstalace ve 3. NP a související práce",
     "cpv": [
       "45000000"
@@ -515,18 +567,26 @@
     "price_vat_included": 7348225.94,
     "price": 7348225.94,
     "outcome": "vybraný dodavatel",
-    "document_count": 2,
+    "document_count": 4,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3906771",
-        "label": "Výzva"
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933834",
+        "label": "Výše skutečně uhrazené ceny za plnění VZ"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3906772",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933835",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933836",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933837",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"
@@ -564,7 +624,41 @@
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
+    "verified_web": true,
+    "verification_level": "official_xml",
+    "verification_source": "PVU XMLdataVZ"
+  },
+  {
+    "source_id": "P26V00006738",
+    "procurement_id": "P26V00006738",
+    "title": "Dodávka elektrické energie VO v roce 2027",
+    "date": "2026-11-05T11:17:02+01:00",
+    "type": "dodávky",
+    "procurement_type": "dodávky",
+    "procurement_regime": "Veřejné zakázky malého rozsahu",
+    "procurement_procedure": "přímé zadání",
+    "status": "dokončen",
+    "description": "Dodávka elektrické energie pro odběrná místa VO v roce 2027",
+    "cpv": [
+      "09000000"
+    ],
+    "offer_deadline": "2026-11-05T11:17:00+01:00",
+    "participant_count": 3,
+    "bid_count": 3,
+    "supplier_ico": "60193492",
+    "supplier_name": "Pražská plynárenská, a.s.",
+    "price_vat_included": 517547.25,
+    "price": 517547.25,
+    "outcome": "vybraný dodavatel",
+    "document_count": 1,
+    "xml_documents": [
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942985",
+        "label": "Smlouva, její změny a dodatky"
+      }
+    ],
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true,
     "verification_level": "official_xml",
     "verification_source": "PVU XMLdataVZ"

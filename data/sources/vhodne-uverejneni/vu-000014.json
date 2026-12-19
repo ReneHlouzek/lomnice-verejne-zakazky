@@ -30,7 +30,7 @@
   "grant_id": null,
   "project_registry_id": null,
   "known_addenda_numbers": [],
-  "document_count": 1,
+  "document_count": 2,
   "verification_level": "official_xml",
   "official_xml_available": true,
   "verified_web": false,
@@ -38,11 +38,15 @@
   "verification_source": "PVU XMLdataVZ",
   "xml_documents": [
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3865358",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942904",
+      "label": "Smlouva, její změny a dodatky"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942905",
       "label": "Smlouva, její změny a dodatky"
     }
   ],
-  "xml_file": "data/xml/20260110_20260916.xml",
+  "xml_file": "data/xml/20260110_20261219.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00004399",
@@ -73,13 +77,17 @@
     "bid_count": 2,
     "price_vat_included": 1953762.88,
     "outcome": "vybraný dodavatel",
-    "document_count": 1,
+    "document_count": 2,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3865358",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942904",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3942905",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml"
+    "xml_file": "data/xml/20260110_20261219.xml"
   }
 }

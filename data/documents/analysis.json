@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 165,
+  "documents_analyzed": 167,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4925,6 +4925,32 @@
     },
     {
       "source": "vhodne-uverejneni",
+      "source_id": "P26V00002405",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zameru",
+      "title": "Rozšíření polikliniky Lomnice nad Popelkou - dokumentace stavebního záměru",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00002405/004.txt",
+      "text_chars": 5643,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 2,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "15.04.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
       "source_id": "P26V00002929",
       "source_url": "https://www.vhodne-uverejneni.cz/zakazka/nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy",
       "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
@@ -5246,6 +5272,30 @@
       "title": "Rekonstrukce topného systému včetně zdroje tepla v objektu K Urnovému háji čp. 118, Lomnice nad Popelkou",
       "document_name": "Smlouva, její změny a dodatky",
       "text_file": "data/documents/P26V00004399/001.txt",
+      "text_chars": 1679,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00004399",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-haji-cp-118-lomnice-nad-popelkou",
+      "title": "Rekonstrukce topného systému včetně zdroje tepla v objektu K Urnovému háji čp. 118, Lomnice nad Popelkou",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00004399/002.txt",
       "text_chars": 1679,
       "document_types": [
         "contract"

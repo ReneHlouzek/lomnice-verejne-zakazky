@@ -30,7 +30,7 @@
   "grant_id": null,
   "project_registry_id": null,
   "known_addenda_numbers": [],
-  "document_count": 2,
+  "document_count": 3,
   "verification_level": "official_xml",
   "official_xml_available": true,
   "verified_web": false,
@@ -38,15 +38,19 @@
   "verification_source": "https://www.vhodne-uverejneni.cz/zakazka/rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zameru",
   "xml_documents": [
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811452",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957924",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811453",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957926",
+      "label": "Smlouva, její změny a dodatky"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957927",
       "label": "Smlouva, její změny a dodatky"
     }
   ],
-  "xml_file": "data/xml/20260110_20260916.xml",
+  "xml_file": "data/xml/20260110_20261219.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00002405",
@@ -75,18 +79,22 @@
     "participant_count": 1,
     "bid_count": 1,
     "price_vat_included": 1228150.0,
-    "document_count": 2,
+    "document_count": 3,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811452",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957924",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3811453",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957926",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957927",
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_at": "2026-09-22"
   }
 }

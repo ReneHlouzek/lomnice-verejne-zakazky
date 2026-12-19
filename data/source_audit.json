@@ -3,12 +3,13 @@
   "buyer_ico": "00275905",
   "sources": {
     "vhodne-uverejneni": {
-      "records": 79,
+      "records": 80,
       "missing_source_url": [
         42,
         44,
         46,
-        48
+        48,
+        79
       ],
       "missing_status": [],
       "missing_price": [

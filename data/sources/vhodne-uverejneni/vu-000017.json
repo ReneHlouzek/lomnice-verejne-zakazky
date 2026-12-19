@@ -35,7 +35,7 @@
   "grant_id": null,
   "project_registry_id": null,
   "known_addenda_numbers": [],
-  "document_count": 23,
+  "document_count": 24,
   "verification_level": "official_xml",
   "official_xml_available": true,
   "verified_web": false,
@@ -43,99 +43,103 @@
   "verification_source": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
   "xml_documents": [
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868297",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962680",
+      "label": "Smlouva, její změny a dodatky"
+    },
+    {
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962681",
       "label": "Písemná zpráva zadavatele"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868298",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962682",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868299",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962683",
       "label": "Smlouva, její změny a dodatky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868300",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962684",
       "label": "Oznámení o výběru nejvhodnější nabídky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868301",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962685",
       "label": "Oznámení o výběru nejvhodnější nabídky"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868302",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962686",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868303",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962687",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868304",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962688",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868305",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962689",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868306",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962690",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868307",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962691",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868308",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962692",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868309",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962693",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868310",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962694",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868311",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962695",
       "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868312",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962696",
       "label": "Výzva"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868313",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962697",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868314",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962698",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868315",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962699",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868316",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962700",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868317",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962701",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868318",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962702",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     },
     {
-      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868319",
+      "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962703",
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     }
   ],
-  "xml_file": "data/xml/20260110_20260916.xml",
+  "xml_file": "data/xml/20260110_20261219.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00002162",
@@ -171,101 +175,105 @@
     "participant_count": 4,
     "bid_count": 1,
     "price_vat_included": 8549584.12,
-    "document_count": 23,
+    "document_count": 24,
     "xml_documents": [
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868297",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962680",
+        "label": "Smlouva, její změny a dodatky"
+      },
+      {
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962681",
         "label": "Písemná zpráva zadavatele"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868298",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962682",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868299",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962683",
         "label": "Smlouva, její změny a dodatky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868300",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962684",
         "label": "Oznámení o výběru nejvhodnější nabídky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868301",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962685",
         "label": "Oznámení o výběru nejvhodnější nabídky"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868302",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962686",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868303",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962687",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868304",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962688",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868305",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962689",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868306",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962690",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868307",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962691",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868308",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962692",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868309",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962693",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868310",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962694",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868311",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962695",
         "label": "Vysvětlení, doplnění, změna zadávací dokumentace"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868312",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962696",
         "label": "Výzva"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868313",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962697",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868314",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962698",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868315",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962699",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868316",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962700",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868317",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962701",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868318",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962702",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       },
       {
-        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3868319",
+        "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962703",
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml"
+    "xml_file": "data/xml/20260110_20261219.xml"
   }
 }

@@ -46,7 +46,7 @@
       "label": "Smlouva, její změny a dodatky"
     }
   ],
-  "xml_file": "data/xml/20260110_20260916.xml",
+  "xml_file": "data/xml/20260110_20261219.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00004395",
@@ -86,7 +86,7 @@
         "label": "Smlouva, její změny a dodatky"
       }
     ],
-    "xml_file": "data/xml/20260110_20260916.xml",
+    "xml_file": "data/xml/20260110_20261219.xml",
     "verified_web": true
   }
 }
