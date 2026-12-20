@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 167,
+  "documents_analyzed": 168,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4191,6 +4191,35 @@
       "amounts_czk": [],
       "dates": [],
       "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00001118",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou",
+      "title": "Sanace vlhkého zdiva sklepních prostor čp. 886, Lomnice nad Popelkou",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00001118/004.txt",
+      "text_chars": 5633,
+      "document_types": [
+        "contract",
+        "addendum"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 1,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "30.09.2026"
+      ],
+      "snippets": [
+        "etail dokumentu # Detail dokumentu ## Výpis systémových zpráv ## Detail dokumentu ### Dodatek č. 1 - příloha č. 1 Smlouva, její změny a dodatky | Velikost | Staženo | Zveřejněno | Změněno | | --- | --- | --- | --- | | 304.54 KB | 6x | 30.09.2026 10:54:46 | 30.09.2026 10:54:46 | [**Soubor ke stažení**Dodatek_1 Rozpocet.pdf](https://www.vhodne"
+      ]
     },
     {
       "source": "vhodne-uverejneni",
