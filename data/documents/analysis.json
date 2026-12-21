@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 168,
+  "documents_analyzed": 169,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4951,6 +4951,35 @@
       "amounts_czk": [],
       "dates": [],
       "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002405",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zameru",
+      "title": "Rozšíření polikliniky Lomnice nad Popelkou - dokumentace stavebního záměru",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00002405/003.txt",
+      "text_chars": 5657,
+      "document_types": [
+        "contract",
+        "addendum"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 1,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "02.12.2026"
+      ],
+      "snippets": [
+        "etail dokumentu # Detail dokumentu ## Výpis systémových zpráv ## Detail dokumentu ### Dodatek k SoD č.1 Smlouva, její změny a dodatky | Velikost | Staženo | Zveřejněno | Změněno | | --- | --- | --- | --- | | 252.98 KB | 3x | 02.12.2026 10:25:29 | 02.12.2026 10:25:29 | [**Soubor ke stažení**Hůla + Hájek - dodatek č. 1_signed.pdf](https://www."
+      ]
     },
     {
       "source": "vhodne-uverejneni",
