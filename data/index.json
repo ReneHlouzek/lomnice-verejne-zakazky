@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "parser_state": "resolved",
-  "generated_at": "2026-12-23T10:11:31.788501+00:00",
+  "generated_at": "2026-12-24T10:32:11.163485+00:00",
   "source": {
     "profile_url": "https://www.vhodne-uverejneni.cz/profil/mesto-lomnice-nad-popelkou",
     "organization_name": "Město Lomnice nad Popelkou",
@@ -11,14 +11,14 @@
     "aktualni-uverejneni": 0,
     "plneni-smlouvy": 28,
     "ukonceno-plneni": 22,
-    "zruseno": 6
+    "zruseno": 5
   },
   "project_type_counts": {
-    "procurement": 44,
+    "procurement": 43,
     "procurement_with_changes": 3,
     "contract_with_changes": 16,
     "contract": 69,
-    "other": 32,
+    "other": 33,
     "unclassified": 0
   },
   "total_projects": 164,
@@ -46,72 +46,71 @@
     "plneni-smlouvy": {
       "label": "Plnění smlouvy",
       "projects": [
-        "p-dodavka-elektricke-energie-vo-0051",
-        "p-dodavka-elektriny-na-vo-0043",
-        "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0007",
-        "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0021",
-        "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0004",
-        "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0049",
-        "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0050",
-        "p-modernizace-uceben-zus-dodavky-0058",
-        "p-modernizace-uceben-zus-stavebni-prace-0009",
-        "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0030",
-        "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0024",
-        "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0011",
-        "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0008",
-        "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0013",
-        "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0037",
-        "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0019",
-        "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0036",
-        "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0033",
-        "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0002",
-        "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0056",
-        "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0014",
-        "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0052",
-        "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0029",
-        "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0038",
-        "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0035",
-        "p-verejne-osvetleni-0015",
-        "p-vo-kosov-podzemni-cast-0048",
-        "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0034"
+        "p-dodavka-elektricke-energie-vo-0024",
+        "p-dodavka-elektriny-na-vo-0032",
+        "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0005",
+        "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0039",
+        "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0007",
+        "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0053",
+        "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0016",
+        "p-modernizace-uceben-zus-dodavky-0001",
+        "p-modernizace-uceben-zus-stavebni-prace-0028",
+        "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0045",
+        "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0017",
+        "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0038",
+        "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0056",
+        "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0054",
+        "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0034",
+        "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0033",
+        "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0052",
+        "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0050",
+        "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0055",
+        "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0015",
+        "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0047",
+        "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0008",
+        "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0041",
+        "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0035",
+        "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0051",
+        "p-verejne-osvetleni-0027",
+        "p-vo-kosov-podzemni-cast-0057",
+        "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0046"
       ]
     },
     "ukonceno-plneni": {
       "label": "Ukončeno plnění",
       "projects": [
-        "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0054",
-        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0046",
-        "p-elektroinstalace-v-objektu-zs-tgm-lomnice-nad-popelkou-0001",
-        "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0006",
-        "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0003",
-        "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0022",
-        "p-lesni-cesta-stransko-0039",
-        "p-lomnice-n-p-vo-smetanova-0010",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0057",
-        "p-obnova-mvn-technolen-lomnice-nad-popelkou-0040",
-        "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0041",
-        "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0017",
-        "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0025",
-        "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0016",
-        "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0027",
-        "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0018",
-        "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0047",
-        "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0028",
-        "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0032",
-        "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0026",
-        "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0020",
-        "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0053"
+        "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0058",
+        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0003",
+        "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0044",
+        "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0023",
+        "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0009",
+        "p-lesni-cesta-stransko-0040",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0037",
+        "p-obnova-mvn-technolen-lomnice-nad-popelkou-0030",
+        "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0011",
+        "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0014",
+        "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0010",
+        "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0013",
+        "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0048",
+        "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0043",
+        "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0042",
+        "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0004",
+        "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0020",
+        "p-stavebni-a-malirske-prace-po-oprave-elektroinstalace-v-budove-materske-0019",
+        "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0049",
+        "p-verejne-osvetleni-v-ul-karla-capka-lomnice-nad-popelkou-1-cast-0002",
+        "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0029",
+        "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0012"
       ]
     },
     "zruseno": {
       "label": "Zrušeno",
       "projects": [
-        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0045",
-        "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0042",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0044",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0031",
-        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0012",
-        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0023"
+        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0031",
+        "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0026",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0025",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0018",
+        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0036"
       ]
     }
   },
@@ -119,190 +118,190 @@
     "procurement": {
       "label": "Veřejná zakázka / výběr / smlouva",
       "projects": [
-        "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0054",
-        "p-dodavka-elektricke-energie-vo-0051",
-        "p-dodavka-elektriny-na-vo-0043",
-        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0045",
-        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0046",
-        "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0006",
-        "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0003",
-        "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0007",
-        "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0021",
-        "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0022",
-        "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0004",
-        "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0049",
-        "p-lomnice-n-p-vo-smetanova-0010",
-        "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0042",
-        "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0050",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0044",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0031",
-        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0057",
-        "p-modernizace-uceben-zus-dodavky-0058",
-        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0012",
-        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0023",
-        "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0024",
-        "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0011",
-        "p-obnova-mvn-technolen-lomnice-nad-popelkou-0040",
-        "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0041",
-        "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0008",
-        "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0013",
-        "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0025",
-        "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0016",
-        "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0037",
-        "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0027",
-        "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0018",
-        "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0028",
-        "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0036",
-        "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0033",
-        "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0002",
-        "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0056",
-        "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0052",
-        "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0029",
-        "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0026",
-        "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0035",
-        "p-verejne-osvetleni-0015",
-        "p-vo-kosov-podzemni-cast-0048",
-        "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0020"
+        "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0058",
+        "p-dodavka-elektricke-energie-vo-0024",
+        "p-dodavka-elektriny-na-vo-0032",
+        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0003",
+        "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0031",
+        "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0044",
+        "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0023",
+        "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0005",
+        "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0039",
+        "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0009",
+        "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0007",
+        "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0053",
+        "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0026",
+        "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0016",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0025",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0018",
+        "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0037",
+        "p-modernizace-uceben-zus-dodavky-0001",
+        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0036",
+        "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0017",
+        "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0038",
+        "p-obnova-mvn-technolen-lomnice-nad-popelkou-0030",
+        "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0011",
+        "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0056",
+        "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0054",
+        "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0010",
+        "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0013",
+        "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0034",
+        "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0048",
+        "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0043",
+        "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0004",
+        "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0052",
+        "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0050",
+        "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0055",
+        "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0015",
+        "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0008",
+        "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0041",
+        "p-stavebni-a-malirske-prace-po-oprave-elektroinstalace-v-budove-materske-0019",
+        "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0049",
+        "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0051",
+        "p-verejne-osvetleni-0027",
+        "p-vo-kosov-podzemni-cast-0057",
+        "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0029"
       ]
     },
     "procurement_with_changes": {
       "label": "Zakázka se změnami / dodatky",
       "projects": [
-        "p-modernizace-uceben-zus-stavebni-prace-0009",
-        "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0030",
-        "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0032"
+        "p-modernizace-uceben-zus-stavebni-prace-0028",
+        "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0045",
+        "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0020"
       ]
     },
     "contract_with_changes": {
       "label": "Smlouva se změnami / dodatky",
       "projects": [
-        "p-dodatek-1-lomnice-n-popelkou-najem-np-0064",
-        "p-dodatek-2-lomnice-n-popelkou-navyseni-pausalnich-plateb-0118",
-        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskynuti-neinvesticni-dotace-0099",
-        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-dotace-z-rozpctu-mest-0113",
-        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-investicni-dotace-z-r-0130",
-        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obe-0122",
-        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0075",
-        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0076",
-        "p-dodatek-c-1-olp-3394-2023-smlouva-dflk-8-6-mesto-lomnice-nad-popelkou-0081",
-        "p-dodatek-c-1-verejnopravni-smlouvoy-o-poskytnuti-neinvesticni-dotace-z-0138",
-        "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-investicni-dotace-z-roz-0125",
-        "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-neinvesticni-dotace-z-r-0105",
-        "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0106",
-        "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0061",
-        "p-dodatek-c-3-ke-smlouve-o-poskytnuti-ucelove-dotace-na-projekt-karavano-0148",
-        "p-elektroinstalace-v-objektu-zs-tgm-lomnice-nad-popelkou-0001"
+        "p-dodatek-1-lomnice-n-popelkou-najem-np-0150",
+        "p-dodatek-2-lomnice-n-popelkou-navyseni-pausalnich-plateb-0147",
+        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskynuti-neinvesticni-dotace-0101",
+        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-dotace-z-rozpctu-mest-0071",
+        "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-investicni-dotace-z-r-0159",
+        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obe-0095",
+        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0120",
+        "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0114",
+        "p-dodatek-c-1-olp-3394-2023-smlouva-dflk-8-6-mesto-lomnice-nad-popelkou-0152",
+        "p-dodatek-c-1-verejnopravni-smlouvoy-o-poskytnuti-neinvesticni-dotace-z-0153",
+        "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-investicni-dotace-z-roz-0131",
+        "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-neinvesticni-dotace-z-r-0068",
+        "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0125",
+        "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0130",
+        "p-dodatek-c-3-ke-smlouve-o-poskytnuti-ucelove-dotace-na-projekt-karavano-0145",
+        "p-verejne-osvetleni-v-ul-karla-capka-lomnice-nad-popelkou-1-cast-0002"
       ]
     },
     "contract": {
       "label": "Smlouva bez rozpoznané zakázky",
       "projects": [
-        "p-07-smlouva-o-dotaci-mesto-lomnice-nad-popelkou-obnova-soklu-a-schodist-0082",
-        "p-07-smlouva-o-poskytnuti-dotace-na-oprava-stresniho-plaste-domu-c-p-886-0086",
-        "p-07-smlouva-o-poskytnuti-dotace-z-programu-7-2-0140",
-        "p-07-smlouva-o-poskytnuti-financniho-daru-mestu-lomnice-nad-popelkou-pro-0129",
-        "p-budouci-darovaci-smlouva-budouci-darovani-pozemku-o-celkove-vymere-833-0158",
-        "p-darovaci-smlouva-c-j-olp-3650-2019-darovani-pozemku-v-k-u-zelechy-0128",
-        "p-darovaci-smlouva-darovani-pozemku-vcetne-vyrazeneho-telesa-komunikace-0137",
-        "p-darovaci-smlouva-rds-lomnice-n-popel-0108",
-        "p-darovaci-smlouva-zabezpeceni-materskych-skol-0110",
-        "p-kupni-smlouva-c-j-olp-101-2024-prodej-pozemku-v-k-u-plouznice-pod-tabo-0159",
-        "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0019",
-        "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0014",
-        "p-smlouva-lomnice-nad-popelkou-a-nowogrodziec-spolecna-cesta-casem-0160",
-        "p-smlouva-o-bezuplatnem-prevodu-a-o-sjednani-jinych-vecnych-prav-pozemky-0074",
-        "p-smlouva-o-bezuplatnem-prevodu-privatizovaneho-majetku-do-vlastnictvi-o-0114",
-        "p-smlouva-o-bezuplatnem-prevodu-vlastnickeho-prava-se-sjednanim-jinych-v-0163",
-        "p-smlouva-o-dilo-oprava-useku-mistni-komunikace-podebradova-v-lomnici-na-0073",
-        "p-smlouva-o-organizovani-verejne-sluzby-0070",
-        "p-smlouva-o-poskytnuti-dotace-dle-nv-c-2-2023-sb-0157",
-        "p-smlouva-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarsk-0095",
-        "p-smlouva-o-poskytnuti-dotace-na-shp-rohanskeho-zamecku-v-lomnici-nad-po-0161",
-        "p-smlouva-o-poskytnuti-dotace-z-df-lk-nakup-ochrannych-prostredku-po-202-0162",
-        "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-2026-0120",
-        "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-podpora-jednotek-pozarn-0084",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-ctyrkolky-pro-jsdh-0139",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0083",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0150",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-repasi-hasicskeho-0069",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-podpora-jednotek-poza-0066",
-        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-v-oblasti-podpory-poz-0115",
-        "p-smlouva-o-poskytnuti-individualni-dotace-mesto-lomnice-nad-popelkou-ul-0104",
-        "p-smlouva-o-poskytnuti-rozmnozeniny-dila-lomnice-nad-popelkou-0153",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-rozpoctu-mesta-0062",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-na-stavebnie-historicky-pruzkum-kr-0131",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-program-1-1-0135",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0065",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0068",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0094",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0107",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0123",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0149",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-lk-programu-c-1-0098",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-programu-7-2-zachranna-obnova-pa-0059",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-7-10-0124",
-        "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-lomni-0088",
-        "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-2194-2022-reko-0071",
-        "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-3553-2023-reko-0089",
-        "p-smlouva-o-spolupraci-pri-realizaci-stavebni-akce-snizeni-energeticke-n-0097",
-        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0090",
-        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0092",
-        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0112",
-        "p-smlouva-o-vybudovani-skiagrafickeho-pracoviste-a-zajisteni-jeho-provoz-0152",
-        "p-statni-fond-podpory-investic-smlouva-c-3908110142-o-poskytnuti-dotace-0154",
-        "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0038",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-lomnice-nad-popel-0155",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0072",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0077",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0079",
+        "p-07-smlouva-o-dotaci-mesto-lomnice-nad-popelkou-obnova-soklu-a-schodist-0135",
+        "p-07-smlouva-o-poskytnuti-dotace-na-oprava-stresniho-plaste-domu-c-p-886-0154",
+        "p-07-smlouva-o-poskytnuti-dotace-z-programu-7-2-0134",
+        "p-07-smlouva-o-poskytnuti-financniho-daru-mestu-lomnice-nad-popelkou-pro-0087",
+        "p-budouci-darovaci-smlouva-budouci-darovani-pozemku-o-celkove-vymere-833-0075",
+        "p-darovaci-smlouva-c-j-olp-3650-2019-darovani-pozemku-v-k-u-zelechy-0137",
+        "p-darovaci-smlouva-darovani-pozemku-vcetne-vyrazeneho-telesa-komunikace-0090",
+        "p-darovaci-smlouva-rds-lomnice-n-popel-0084",
+        "p-darovaci-smlouva-zabezpeceni-materskych-skol-0118",
+        "p-kupni-smlouva-c-j-olp-101-2024-prodej-pozemku-v-k-u-plouznice-pod-tabo-0112",
+        "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0033",
+        "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0047",
+        "p-smlouva-lomnice-nad-popelkou-a-nowogrodziec-spolecna-cesta-casem-0143",
+        "p-smlouva-o-bezuplatnem-prevodu-a-o-sjednani-jinych-vecnych-prav-pozemky-0067",
+        "p-smlouva-o-bezuplatnem-prevodu-privatizovaneho-majetku-do-vlastnictvi-o-0164",
+        "p-smlouva-o-bezuplatnem-prevodu-vlastnickeho-prava-se-sjednanim-jinych-v-0092",
+        "p-smlouva-o-dilo-oprava-useku-mistni-komunikace-podebradova-v-lomnici-na-0082",
+        "p-smlouva-o-organizovani-verejne-sluzby-0158",
+        "p-smlouva-o-poskytnuti-dotace-dle-nv-c-2-2023-sb-0111",
+        "p-smlouva-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarsk-0060",
+        "p-smlouva-o-poskytnuti-dotace-na-shp-rohanskeho-zamecku-v-lomnici-nad-po-0109",
+        "p-smlouva-o-poskytnuti-dotace-z-df-lk-nakup-ochrannych-prostredku-po-202-0081",
+        "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-2026-0083",
+        "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-podpora-jednotek-pozarn-0065",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-ctyrkolky-pro-jsdh-0078",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0089",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0115",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-repasi-hasicskeho-0132",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-podpora-jednotek-poza-0072",
+        "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-v-oblasti-podpory-poz-0144",
+        "p-smlouva-o-poskytnuti-individualni-dotace-mesto-lomnice-nad-popelkou-ul-0122",
+        "p-smlouva-o-poskytnuti-rozmnozeniny-dila-lomnice-nad-popelkou-0097",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-rozpoctu-mesta-0155",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-na-stavebnie-historicky-pruzkum-kr-0119",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-program-1-1-0102",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0108",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0116",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0121",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0124",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0140",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0157",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-lk-programu-c-1-0110",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-programu-7-2-zachranna-obnova-pa-0103",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-7-10-0098",
+        "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-lomni-0105",
+        "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-2194-2022-reko-0100",
+        "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-3553-2023-reko-0127",
+        "p-smlouva-o-spolupraci-pri-realizaci-stavebni-akce-snizeni-energeticke-n-0059",
+        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0085",
+        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0123",
+        "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0163",
+        "p-smlouva-o-vybudovani-skiagrafickeho-pracoviste-a-zajisteni-jeho-provoz-0069",
+        "p-statni-fond-podpory-investic-smlouva-c-3908110142-o-poskytnuti-dotace-0138",
+        "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0035",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-lomnice-nad-popel-0162",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0062",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0064",
         "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0091",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0103",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0121",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0147",
-        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0151",
-        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0109",
-        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0111",
-        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0143",
-        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0156",
-        "p-verejnopravnmi-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0145",
-        "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0034"
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0107",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0117",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0129",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0141",
+        "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0142",
+        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0076",
+        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0093",
+        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0126",
+        "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0146",
+        "p-verejnopravnmi-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0160",
+        "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0046"
       ]
     },
     "other": {
       "label": "Ostatní záznamy",
       "projects": [
-        "p-86-olp-2721-2023-8-2-mesto-lomnice-nad-popelkou-0085",
-        "p-dodavka-elektricke-energie-vo-v-roce-2027-0005",
-        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-001-52775-0101",
-        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-002-52775-0087",
-        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-25-003-52776-0141",
-        "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-18-003-19210-0134",
-        "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-20-007-19210-0119",
-        "p-dohoda-o-pouzivani-vyplatniho-stroje-k-uhrade-cen-za-postovni-sluzby-0126",
-        "p-dohoda-o-zmene-podminek-poskytnuti-dotace-na-zaklade-smlouvy-c-9270370-0116",
-        "p-financovani-registrovanych-socialnich-sluzeb-dle-zakona-c-108-2006-sb-0136",
-        "p-kamerovy-system-lomnice-nad-popelkou-0144",
-        "p-lesni-cesta-stransko-0039",
-        "p-lomnice-nad-popelkou-najem-np-pro-oop-0142",
-        "p-memorandum-o-vzajemne-spolupraci-v-ramci-akce-rekonstrukce-silnice-ii-0060",
-        "p-o-prevodu-z-majetku-cr-s-pravem-hospodarit-pro-lcr-0164",
-        "p-obnova-byvale-svobodovy-hrobky-na-hrbitove-v-lomnici-nad-popelkou-okna-0096",
-        "p-obnova-rybnika-matous-v-lomnici-nad-popelkou-0132",
-        "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0017",
-        "p-podskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarskem-zajmu-0093",
-        "p-poskytnuti-dotace-z-dotacniho-fondu-libereckeho-kraje-program-c-1-1-po-0100",
-        "p-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraje-na-proje-0127",
-        "p-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-kara-0133",
-        "p-poskytnuti-ucelove-neinvesticni-dotace-na-vypracovani-planu-ochrany-pr-0102",
-        "p-poskytnuti-ucelove-neinvesticni-dotace-na-zavazek-verejne-sluzby-z-roz-0080",
-        "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0047",
-        "p-rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-0055",
-        "p-ucelova-dotace-na-projekt-porizeni-domacich-komposteru-0117",
-        "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-dotacniho-programu-podpora-0067",
-        "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-rekonstrukce-mu-0063",
-        "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0053",
-        "p-zmena-vyse-celkove-neinvesticni-alokace-kterou-lze-pouzit-vyhradne-na-0078",
-        "p-zmena-vyse-celkove-neinvesticni-alokace-vyhradne-na-pouziti-na-provoz-0146"
+        "p-86-olp-2721-2023-8-2-mesto-lomnice-nad-popelkou-0099",
+        "p-dodavka-elektricke-energie-vo-v-roce-2027-0022",
+        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-001-52775-0113",
+        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-002-52775-0106",
+        "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-25-003-52776-0161",
+        "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-18-003-19210-0070",
+        "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-20-007-19210-0094",
+        "p-dohoda-o-pouzivani-vyplatniho-stroje-k-uhrade-cen-za-postovni-sluzby-0074",
+        "p-dohoda-o-zmene-podminek-poskytnuti-dotace-na-zaklade-smlouvy-c-9270370-0073",
+        "p-financovani-registrovanych-socialnich-sluzeb-dle-zakona-c-108-2006-sb-0066",
+        "p-kamerovy-system-lomnice-nad-popelkou-0088",
+        "p-lesni-cesta-stransko-0040",
+        "p-lomnice-nad-popelkou-najem-np-pro-oop-0133",
+        "p-memorandum-o-vzajemne-spolupraci-v-ramci-akce-rekonstrukce-silnice-ii-0086",
+        "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0006",
+        "p-o-prevodu-z-majetku-cr-s-pravem-hospodarit-pro-lcr-0104",
+        "p-obnova-byvale-svobodovy-hrobky-na-hrbitove-v-lomnici-nad-popelkou-okna-0079",
+        "p-obnova-rybnika-matous-v-lomnici-nad-popelkou-0149",
+        "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0014",
+        "p-podskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarskem-zajmu-0139",
+        "p-poskytnuti-dotace-z-dotacniho-fondu-libereckeho-kraje-program-c-1-1-po-0128",
+        "p-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraje-na-proje-0096",
+        "p-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-kara-0080",
+        "p-poskytnuti-ucelove-neinvesticni-dotace-na-vypracovani-planu-ochrany-pr-0061",
+        "p-poskytnuti-ucelove-neinvesticni-dotace-na-zavazek-verejne-sluzby-z-roz-0151",
+        "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0042",
+        "p-rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-0021",
+        "p-ucelova-dotace-na-projekt-porizeni-domacich-komposteru-0136",
+        "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-dotacniho-programu-podpora-0077",
+        "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-rekonstrukce-mu-0148",
+        "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0012",
+        "p-zmena-vyse-celkove-neinvesticni-alokace-kterou-lze-pouzit-vyhradne-na-0156",
+        "p-zmena-vyse-celkove-neinvesticni-alokace-vyhradne-na-pouziti-na-provoz-0063"
       ]
     },
     "unclassified": {
@@ -312,7 +311,7 @@
   },
   "projects": [
     {
-      "id": "p-07-smlouva-o-dotaci-mesto-lomnice-nad-popelkou-obnova-soklu-a-schodist-0082",
+      "id": "p-07-smlouva-o-dotaci-mesto-lomnice-nad-popelkou-obnova-soklu-a-schodist-0135",
       "title": "07 Smlouva o dotaci, Město Lomnice nad Popelkou, obnova soklu a schodiště budovy muzea",
       "status": "unclassified",
       "project_type": "contract",
@@ -333,7 +332,7 @@
       }
     },
     {
-      "id": "p-07-smlouva-o-poskytnuti-dotace-na-oprava-stresniho-plaste-domu-c-p-886-0086",
+      "id": "p-07-smlouva-o-poskytnuti-dotace-na-oprava-stresniho-plaste-domu-c-p-886-0154",
       "title": "07 Smlouva o poskytnutí dotace na Oprava střešního pláště domu č.p. 886",
       "status": "unclassified",
       "project_type": "contract",
@@ -354,7 +353,7 @@
       }
     },
     {
-      "id": "p-07-smlouva-o-poskytnuti-dotace-z-programu-7-2-0140",
+      "id": "p-07-smlouva-o-poskytnuti-dotace-z-programu-7-2-0134",
       "title": "07 Smlouva o poskytnutí dotace z programu 7.2",
       "status": "unclassified",
       "project_type": "contract",
@@ -375,7 +374,7 @@
       }
     },
     {
-      "id": "p-07-smlouva-o-poskytnuti-financniho-daru-mestu-lomnice-nad-popelkou-pro-0129",
+      "id": "p-07-smlouva-o-poskytnuti-financniho-daru-mestu-lomnice-nad-popelkou-pro-0087",
       "title": "07 Smlouva o poskytnutí finančního daru Městu Lomnice nad Popelkou Program regenerace 2021",
       "status": "unclassified",
       "project_type": "contract",
@@ -396,7 +395,7 @@
       }
     },
     {
-      "id": "p-86-olp-2721-2023-8-2-mesto-lomnice-nad-popelkou-0085",
+      "id": "p-86-olp-2721-2023-8-2-mesto-lomnice-nad-popelkou-0099",
       "title": "86_OLP/2721/2023_8.2 Město Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -417,7 +416,7 @@
       }
     },
     {
-      "id": "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0054",
+      "id": "p-automobil-pro-terenni-socialni-sluzbu-pecovatelske-sluzby-lomnice-nad-0058",
       "title": "Automobil pro terénní sociální službu Pečovatelské služby Lomnice nad Popelkou, příspěvkové organizace",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -438,7 +437,7 @@
       }
     },
     {
-      "id": "p-budouci-darovaci-smlouva-budouci-darovani-pozemku-o-celkove-vymere-833-0158",
+      "id": "p-budouci-darovaci-smlouva-budouci-darovani-pozemku-o-celkove-vymere-833-0075",
       "title": "budoucí darovací smlouva - budoucí darování pozemků o celkové výměře 8333 m2 v k.ú. Lomnice nad Popelkou a k.ú. želechy v četně vyřazovaného tělesa komunikace ev.č. III/28613 na pozemcích",
       "status": "unclassified",
       "project_type": "contract",
@@ -459,7 +458,7 @@
       }
     },
     {
-      "id": "p-darovaci-smlouva-c-j-olp-3650-2019-darovani-pozemku-v-k-u-zelechy-0128",
+      "id": "p-darovaci-smlouva-c-j-olp-3650-2019-darovani-pozemku-v-k-u-zelechy-0137",
       "title": "Darovací smlouva č.j. OLP/3650/2019 - darování pozemku v k.ú. Želechy",
       "status": "unclassified",
       "project_type": "contract",
@@ -480,7 +479,7 @@
       }
     },
     {
-      "id": "p-darovaci-smlouva-darovani-pozemku-vcetne-vyrazeneho-telesa-komunikace-0137",
+      "id": "p-darovaci-smlouva-darovani-pozemku-vcetne-vyrazeneho-telesa-komunikace-0090",
       "title": "darovací smlouva - darování pozemků včetně vyřazeného tělesa komunikace ev.č. III/2847 na pozemcích v k.ú. Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -501,7 +500,7 @@
       }
     },
     {
-      "id": "p-darovaci-smlouva-rds-lomnice-n-popel-0108",
+      "id": "p-darovaci-smlouva-rds-lomnice-n-popel-0084",
       "title": "Darovací smlouva - RDS Lomnice n. Popel.",
       "status": "unclassified",
       "project_type": "contract",
@@ -522,7 +521,7 @@
       }
     },
     {
-      "id": "p-darovaci-smlouva-zabezpeceni-materskych-skol-0110",
+      "id": "p-darovaci-smlouva-zabezpeceni-materskych-skol-0118",
       "title": "Darovací smlouva - zabezpečení mateřských škol",
       "status": "unclassified",
       "project_type": "contract",
@@ -543,7 +542,7 @@
       }
     },
     {
-      "id": "p-dodatek-1-lomnice-n-popelkou-najem-np-0064",
+      "id": "p-dodatek-1-lomnice-n-popelkou-najem-np-0150",
       "title": "Dodatek 1 Lomnice n.Popelkou - nájem NP",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -564,7 +563,7 @@
       }
     },
     {
-      "id": "p-dodatek-2-lomnice-n-popelkou-navyseni-pausalnich-plateb-0118",
+      "id": "p-dodatek-2-lomnice-n-popelkou-navyseni-pausalnich-plateb-0147",
       "title": "Dodatek 2 Lomnice n. Popelkou - navýšení paušálních plateb",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -585,7 +584,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskynuti-neinvesticni-dotace-0099",
+      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskynuti-neinvesticni-dotace-0101",
       "title": "Dodatek č. 1 k veřejnoprávní smlouvě o poskynutí neinvestiční dotace",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -606,7 +605,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-dotace-z-rozpctu-mest-0113",
+      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-dotace-z-rozpctu-mest-0071",
       "title": "Dodatek č. 1 k veřejnoprávní smlouvě o poskytnutí dotace z rozpčtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -627,7 +626,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-investicni-dotace-z-r-0130",
+      "id": "p-dodatek-c-1-k-verejnopravni-smlouve-o-poskytnuti-investicni-dotace-z-r-0159",
       "title": "Dodatek č. 1 k veřejnoprávní smlouvě o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -648,7 +647,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obe-0122",
+      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obe-0095",
       "title": "Dodatek č. 1 ke smlouvě o poskytnutí dotace na poskytování služeb v obecném hospodářském zájmu z rozpočtu Libereckého kraje z finančních prostředků Ministerstva práce a sociálních věcí, č. OLP/588/2016",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -669,7 +668,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0075",
+      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0120",
       "title": "Dodatek č. 1 ke smlouvě o poskytnutí účelové dotace Libereckému kraji z rozpočtu Města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -690,7 +689,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0076",
+      "id": "p-dodatek-c-1-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0114",
       "title": "Dodatek č. 1 ke smlouvě o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na projekt karavanová stání v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -711,7 +710,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-olp-3394-2023-smlouva-dflk-8-6-mesto-lomnice-nad-popelkou-0081",
+      "id": "p-dodatek-c-1-olp-3394-2023-smlouva-dflk-8-6-mesto-lomnice-nad-popelkou-0152",
       "title": "Dodatek č. 1 OLP/3394/2023 - Smlouva DFLK 8.6 - Město Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -732,7 +731,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-verejnopravni-smlouvoy-o-poskytnuti-neinvesticni-dotace-z-0138",
+      "id": "p-dodatek-c-1-verejnopravni-smlouvoy-o-poskytnuti-neinvesticni-dotace-z-0153",
       "title": "Dodatek č. 1 veřejnoprávní smlouvoy o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -753,7 +752,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-investicni-dotace-z-roz-0125",
+      "id": "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-investicni-dotace-z-roz-0131",
       "title": "Dodatek č. 1 veřejnoprávní smlouvy o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -774,7 +773,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-neinvesticni-dotace-z-r-0105",
+      "id": "p-dodatek-c-1-verejnopravni-smlouvy-o-poskytnuti-neinvesticni-dotace-z-r-0068",
       "title": "Dodatek č. 1 veřejnoprávní smlouvy o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou na akci Lomnice nad Popelkou - KOšov , obnova vodovodu",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -795,7 +794,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0106",
+      "id": "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-0125",
       "title": "Dodatek č.2 ke Smlouvě o poskytnutí účelové dotace Libereckému kraji z rozpočtu Města Lomnice nad Popelkou na stavební akci „II/286 x II/284 Lomnice nad Popelkou - havárie zdi - nezpůsobilé výdaje“",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -816,7 +815,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0061",
+      "id": "p-dodatek-c-2-ke-smlouve-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-l-0130",
       "title": "Dodatek č. 2 ke smlouvě o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na projekt karavanová stání Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -837,7 +836,7 @@
       }
     },
     {
-      "id": "p-dodatek-c-3-ke-smlouve-o-poskytnuti-ucelove-dotace-na-projekt-karavano-0148",
+      "id": "p-dodatek-c-3-ke-smlouve-o-poskytnuti-ucelove-dotace-na-projekt-karavano-0145",
       "title": "Dodatek č. 3 ke smlouvě o poskytnutí účelové dotace na projekt Karavanové stání - Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract_with_changes",
@@ -858,7 +857,7 @@
       }
     },
     {
-      "id": "p-dodavka-elektricke-energie-vo-0051",
+      "id": "p-dodavka-elektricke-energie-vo-0024",
       "title": "Dodávka elektrické energie VO",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -879,7 +878,7 @@
       }
     },
     {
-      "id": "p-dodavka-elektricke-energie-vo-v-roce-2027-0005",
+      "id": "p-dodavka-elektricke-energie-vo-v-roce-2027-0022",
       "title": "Dodávka elektrické energie VO v roce 2027",
       "status": "unclassified",
       "project_type": "other",
@@ -900,7 +899,7 @@
       }
     },
     {
-      "id": "p-dodavka-elektriny-na-vo-0043",
+      "id": "p-dodavka-elektriny-na-vo-0032",
       "title": "Dodávka elektřiny na VO",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -921,7 +920,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-001-52775-0101",
+      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-001-52775-0113",
       "title": "Dohoda o poskytnutí dotace na projekt rozvoje venkova ČR - 24/001/52775/433/000057",
       "status": "unclassified",
       "project_type": "other",
@@ -942,7 +941,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-002-52775-0087",
+      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-24-002-52775-0106",
       "title": "Dohoda o poskytnutí dotace na projekt rozvoje venkova ČR - 24/002/52775/433/013276",
       "status": "unclassified",
       "project_type": "other",
@@ -963,7 +962,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-25-003-52776-0141",
+      "id": "p-dohoda-o-poskytnuti-dotace-na-projekt-rozvoje-venkova-cr-25-003-52776-0161",
       "title": "Dohoda o poskytnutí dotace na projekt rozvoje venkova ČR - 25/003/52776/433/005885",
       "status": "unclassified",
       "project_type": "other",
@@ -984,7 +983,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-18-003-19210-0134",
+      "id": "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-18-003-19210-0070",
       "title": "Dohoda o poskytnutí dotace z Programu rozvoje venkova ČR - 18/003/19210/451/173/002129",
       "status": "unclassified",
       "project_type": "other",
@@ -1005,7 +1004,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-20-007-19210-0119",
+      "id": "p-dohoda-o-poskytnuti-dotace-z-programu-rozvoje-venkova-cr-20-007-19210-0094",
       "title": "Dohoda o poskytnutí dotace z Programu rozvoje venkova ČR - 20/007/19210/451/173/001124",
       "status": "unclassified",
       "project_type": "other",
@@ -1026,7 +1025,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-pouzivani-vyplatniho-stroje-k-uhrade-cen-za-postovni-sluzby-0126",
+      "id": "p-dohoda-o-pouzivani-vyplatniho-stroje-k-uhrade-cen-za-postovni-sluzby-0074",
       "title": "Dohoda o používání výplatního stroje k úhradě cen za poštovní služby",
       "status": "unclassified",
       "project_type": "other",
@@ -1047,7 +1046,7 @@
       }
     },
     {
-      "id": "p-dohoda-o-zmene-podminek-poskytnuti-dotace-na-zaklade-smlouvy-c-9270370-0116",
+      "id": "p-dohoda-o-zmene-podminek-poskytnuti-dotace-na-zaklade-smlouvy-c-9270370-0073",
       "title": "Dohoda o změně podmínek poskytnutí dotace na základě Smlouvy č. 9270370988,dle NV č. 146/2003 Sb.",
       "status": "unclassified",
       "project_type": "other",
@@ -1068,28 +1067,7 @@
       }
     },
     {
-      "id": "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0045",
-      "title": "Domov pro osoby s poruchou autistického spektra",
-      "status": "zruseno",
-      "project_type": "procurement",
-      "record_types": {
-        "tender": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "vhodne-uverejneni"
-      ],
-      "first_observed": "2020-09-08",
-      "last_observed": "2020-09-08",
-      "supplier_ico": null,
-      "procurement_signal": {
-        "level": "explicit",
-        "label": "Výslovná vazba na veřejnou zakázku",
-        "reason": "Zdrojový text obsahuje přímou zmínku o veřejné zakázce, výběru nebo zadávacím řízení."
-      }
-    },
-    {
-      "id": "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0046",
+      "id": "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0003",
       "title": "Domov pro osoby s poruchou autistického spektra",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1110,28 +1088,28 @@
       }
     },
     {
-      "id": "p-elektroinstalace-v-objektu-zs-tgm-lomnice-nad-popelkou-0001",
-      "title": "Elektroinstalace v objektu ZŠ TGM Lomnice nad Popelkou",
-      "status": "ukonceno-plneni",
-      "project_type": "contract_with_changes",
+      "id": "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0031",
+      "title": "Domov pro osoby s poruchou autistického spektra",
+      "status": "zruseno",
+      "project_type": "procurement",
       "record_types": {
-        "contract": 1
+        "tender": 1
       },
       "source_count": 1,
       "source_types": [
         "vhodne-uverejneni"
       ],
-      "first_observed": "2021-06-24",
-      "last_observed": "2021-06-24",
-      "supplier_ico": "25937499",
+      "first_observed": "2020-09-08",
+      "last_observed": "2020-09-08",
+      "supplier_ico": null,
       "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+        "level": "explicit",
+        "label": "Výslovná vazba na veřejnou zakázku",
+        "reason": "Zdrojový text obsahuje přímou zmínku o veřejné zakázce, výběru nebo zadávacím řízení."
       }
     },
     {
-      "id": "p-financovani-registrovanych-socialnich-sluzeb-dle-zakona-c-108-2006-sb-0136",
+      "id": "p-financovani-registrovanych-socialnich-sluzeb-dle-zakona-c-108-2006-sb-0066",
       "title": "Financování registrovaných sociálních služeb dle zákona č. 108/2006 Sb., o sociálních službách, ve znění pozdějších předpisů.",
       "status": "unclassified",
       "project_type": "other",
@@ -1152,7 +1130,7 @@
       }
     },
     {
-      "id": "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0006",
+      "id": "p-instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomn-0044",
       "title": "Instalace domovního telefonu a rozvodů strukturované kabeláže NNP, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1173,7 +1151,7 @@
       }
     },
     {
-      "id": "p-kamerovy-system-lomnice-nad-popelkou-0144",
+      "id": "p-kamerovy-system-lomnice-nad-popelkou-0088",
       "title": "Kamerový systém Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -1194,7 +1172,7 @@
       }
     },
     {
-      "id": "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0003",
+      "id": "p-karavanove-stani-koupaliste-lomnice-nad-popelkou-0023",
       "title": "Karavanové stání Koupaliště, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1215,7 +1193,7 @@
       }
     },
     {
-      "id": "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0007",
+      "id": "p-koupe-pozemku-p-p-c-2112-1-2141-16-a-5319-v-k-u-lomnice-nad-popelkou-0005",
       "title": "Koupě pozemků p. p. č. 2112/1, 2141/16, a 5319 v k. ú. Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1236,7 +1214,7 @@
       }
     },
     {
-      "id": "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0021",
+      "id": "p-koupe-pozemku-p-p-c-453-v-k-u-lomnice-nad-popelkou-0039",
       "title": "Koupě pozemku p. p. č. 453 v k. ú. Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1257,7 +1235,7 @@
       }
     },
     {
-      "id": "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0022",
+      "id": "p-koupe-pozemku-pro-parkoviste-mestskeho-koupaliste-0009",
       "title": "Koupě pozemků pro parkoviště Městského koupaliště",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1278,7 +1256,7 @@
       }
     },
     {
-      "id": "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0004",
+      "id": "p-koupe-spoluvlastnickeho-podilu-id-1-2-na-krizove-vile-0007",
       "title": "Koupě spoluvlastnického podílu id. 1/2 na Křížově vile",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1299,7 +1277,7 @@
       }
     },
     {
-      "id": "p-kupni-smlouva-c-j-olp-101-2024-prodej-pozemku-v-k-u-plouznice-pod-tabo-0159",
+      "id": "p-kupni-smlouva-c-j-olp-101-2024-prodej-pozemku-v-k-u-plouznice-pod-tabo-0112",
       "title": "Kupní smlouva č.j.OLP/101/2024, prodej pozemku v k.ú. Ploužnice pod Táborem",
       "status": "unclassified",
       "project_type": "contract",
@@ -1320,7 +1298,7 @@
       }
     },
     {
-      "id": "p-lesni-cesta-stransko-0039",
+      "id": "p-lesni-cesta-stransko-0040",
       "title": "Lesní cesta „Stránsko“",
       "status": "ukonceno-plneni",
       "project_type": "other",
@@ -1341,7 +1319,7 @@
       }
     },
     {
-      "id": "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0049",
+      "id": "p-lomnice-n-p-ul-5-kvetna-destova-kanalizace-0053",
       "title": "Lomnice n. P., ul. 5. května - dešťová kanalizace",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1362,28 +1340,7 @@
       }
     },
     {
-      "id": "p-lomnice-n-p-vo-smetanova-0010",
-      "title": "Lomnice n. P. - VO Smetanova",
-      "status": "ukonceno-plneni",
-      "project_type": "procurement",
-      "record_types": {
-        "tender": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "vhodne-uverejneni"
-      ],
-      "first_observed": "2023-12-22",
-      "last_observed": "2023-12-22",
-      "supplier_ico": "25298194",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-lomnice-nad-popelkou-najem-np-pro-oop-0142",
+      "id": "p-lomnice-nad-popelkou-najem-np-pro-oop-0133",
       "title": "Lomnice nad Popelkou - nájem NP pro OOP",
       "status": "unclassified",
       "project_type": "other",
@@ -1404,7 +1361,7 @@
       }
     },
     {
-      "id": "p-memorandum-o-vzajemne-spolupraci-v-ramci-akce-rekonstrukce-silnice-ii-0060",
+      "id": "p-memorandum-o-vzajemne-spolupraci-v-ramci-akce-rekonstrukce-silnice-ii-0086",
       "title": "Memorandum o vzájemné spolupráci v rámci akce „Rekonstrukce silnice II/284, Lomnice nad Popelkou“",
       "status": "unclassified",
       "project_type": "other",
@@ -1425,7 +1382,7 @@
       }
     },
     {
-      "id": "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0042",
+      "id": "p-mesto-lomnice-nad-popelkou-cisternova-automobilova-strikacka-0026",
       "title": "Město Lomnice nad Popelkou - Cisternová automobilová stříkačka",
       "status": "zruseno",
       "project_type": "procurement",
@@ -1446,7 +1403,7 @@
       }
     },
     {
-      "id": "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0050",
+      "id": "p-misto-pro-prechazeni-pres-ul-gen-ludvika-svobody-lomnice-nad-popelkou-0016",
       "title": "Místo pro přecházení přes ul. Gen. Ludvíka Svobody, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1467,7 +1424,7 @@
       }
     },
     {
-      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0044",
+      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-staveb-0025",
       "title": "Modernizace infrastruktury ZŠ T. G. Masaryka Lomnice nad Popelkou – stavební práce",
       "status": "zruseno",
       "project_type": "procurement",
@@ -1488,7 +1445,7 @@
       }
     },
     {
-      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0031",
+      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0018",
       "title": "\"Modernizace infrastruktury ZŠ T. G. Masaryka Lomnice nad Popelkou – vybavení\" Část 1 - Nábytek",
       "status": "zruseno",
       "project_type": "procurement",
@@ -1509,7 +1466,7 @@
       }
     },
     {
-      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0057",
+      "id": "p-modernizace-infrastruktury-zs-t-g-masaryka-lomnice-nad-popelkou-vybave-0037",
       "title": "\"Modernizace infrastruktury ZŠ T. G. Masaryka Lomnice nad Popelkou – vybavení\" Část 1 - Nábytek",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1530,7 +1487,7 @@
       }
     },
     {
-      "id": "p-modernizace-uceben-zus-dodavky-0058",
+      "id": "p-modernizace-uceben-zus-dodavky-0001",
       "title": "Modernizace UČEBEN ZUŠ - dodávky",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1551,7 +1508,7 @@
       }
     },
     {
-      "id": "p-modernizace-uceben-zus-stavebni-prace-0009",
+      "id": "p-modernizace-uceben-zus-stavebni-prace-0028",
       "title": "Modernizace UČEBEN ZUŠ - stavební práce",
       "status": "plneni-smlouvy",
       "project_type": "procurement_with_changes",
@@ -1573,7 +1530,7 @@
       }
     },
     {
-      "id": "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0030",
+      "id": "p-nastupni-misto-kosov-a-rvacov-lomnice-nad-popelkou-0045",
       "title": "Nástupní místo Košov a Rváčov, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement_with_changes",
@@ -1594,28 +1551,28 @@
       }
     },
     {
-      "id": "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0012",
+      "id": "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0006",
       "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
-      "status": "zruseno",
-      "project_type": "procurement",
+      "status": "unclassified",
+      "project_type": "other",
       "record_types": {
-        "tender": 1
+        "source_record": 1
       },
       "source_count": 1,
       "source_types": [
         "vhodne-uverejneni"
       ],
-      "first_observed": "2025-07-22",
-      "last_observed": "2025-07-22",
+      "first_observed": "2026-05-04",
+      "last_observed": "2026-05-04",
       "supplier_ico": null,
       "procurement_signal": {
-        "level": "explicit",
-        "label": "Výslovná vazba na veřejnou zakázku",
-        "reason": "Zdrojový text obsahuje přímou zmínku o veřejné zakázce, výběru nebo zadávacím řízení."
+        "level": "likely",
+        "label": "Pravděpodobně souvisí se zakázkou",
+        "reason": "Název/předmět odpovídá investiční dodávce, stavebním pracím nebo jiné běžné zadavatelské dodávce; způsob výběru dodavatele z tohoto záznamu sám o sobě neplyne."
       }
     },
     {
-      "id": "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0023",
+      "id": "p-nemocnice-nasledne-pece-lomnice-nad-popelkou-investice-a-opravy-0036",
       "title": "Nemocnice následné péče Lomnice nad Popelkou – investice a opravy",
       "status": "zruseno",
       "project_type": "procurement",
@@ -1636,7 +1593,7 @@
       }
     },
     {
-      "id": "p-o-prevodu-z-majetku-cr-s-pravem-hospodarit-pro-lcr-0164",
+      "id": "p-o-prevodu-z-majetku-cr-s-pravem-hospodarit-pro-lcr-0104",
       "title": "o převodu z majetku ČR s právem hospodařit pro LČR",
       "status": "unclassified",
       "project_type": "other",
@@ -1657,7 +1614,7 @@
       }
     },
     {
-      "id": "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0024",
+      "id": "p-obnova-asfaltoveho-krytu-komunikace-k-oborskemu-rybniku-lomnice-nad-po-0017",
       "title": "Obnova asfaltového krytu komunikace k Oborskému rybníku, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1678,7 +1635,7 @@
       }
     },
     {
-      "id": "p-obnova-byvale-svobodovy-hrobky-na-hrbitove-v-lomnici-nad-popelkou-okna-0096",
+      "id": "p-obnova-byvale-svobodovy-hrobky-na-hrbitove-v-lomnici-nad-popelkou-okna-0079",
       "title": "Obnova bývalé Svobodovy hrobky na hřbitově v Lomnici nad Popelkou - okna a vstupní dveře",
       "status": "unclassified",
       "project_type": "other",
@@ -1699,7 +1656,7 @@
       }
     },
     {
-      "id": "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0011",
+      "id": "p-obnova-komunikace-lomnice-nad-popelkou-chlum-i-etapa-0038",
       "title": "Obnova komunikace Lomnice nad Popelkou – Chlum, I. etapa",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1720,7 +1677,7 @@
       }
     },
     {
-      "id": "p-obnova-mvn-technolen-lomnice-nad-popelkou-0040",
+      "id": "p-obnova-mvn-technolen-lomnice-nad-popelkou-0030",
       "title": "Obnova MVN Technolen, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1741,7 +1698,7 @@
       }
     },
     {
-      "id": "p-obnova-rybnika-matous-v-lomnici-nad-popelkou-0132",
+      "id": "p-obnova-rybnika-matous-v-lomnici-nad-popelkou-0149",
       "title": "Obnova rybníka Matouš v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -1762,7 +1719,7 @@
       }
     },
     {
-      "id": "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0041",
+      "id": "p-obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou-0011",
       "title": "Obnova tělocvičen při ZŠ T. G. Masaryka v Lomnici nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1783,7 +1740,7 @@
       }
     },
     {
-      "id": "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0008",
+      "id": "p-oprava-fasady-sportovni-haly-cp-999-ul-za-skolou-v-lomnici-nad-popelko-0056",
       "title": "Oprava fasády sportovní haly čp. 999, ul. Za Školou v Lomnici nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1804,7 +1761,7 @@
       }
     },
     {
-      "id": "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0017",
+      "id": "p-oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou-0014",
       "title": "Oprava povrchu komunikace Rváčov - II. etapa, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "other",
@@ -1825,7 +1782,7 @@
       }
     },
     {
-      "id": "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0013",
+      "id": "p-oprava-strechy-domu-c-p-32-ul-antala-staska-v-lomnici-nad-popelkou-0054",
       "title": "Oprava střechy domu č.p. 32, ul. Antala Staška v Lomnici nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1846,7 +1803,7 @@
       }
     },
     {
-      "id": "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0025",
+      "id": "p-oprava-vytluku-komunikaci-2024-lomnice-nad-popelkou-0010",
       "title": "Oprava výtluků komunikací 2024, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1867,7 +1824,7 @@
       }
     },
     {
-      "id": "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0016",
+      "id": "p-oprava-vytluku-komunikaci-2025-lomnice-nad-popelkou-0013",
       "title": "Oprava výtluků komunikací 2025, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -1888,7 +1845,7 @@
       }
     },
     {
-      "id": "p-podskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarskem-zajmu-0093",
+      "id": "p-podskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarskem-zajmu-0139",
       "title": "Podskytnutí dotace na poskytování služeb v obecném hospodářském zájmu z rozpočtu LK z finančních prostředků MPSV.",
       "status": "unclassified",
       "project_type": "other",
@@ -1909,7 +1866,7 @@
       }
     },
     {
-      "id": "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0037",
+      "id": "p-pojisteni-majetku-mesta-jeho-prispevkovych-organizaci-a-jejich-pojiste-0034",
       "title": "Pojištění majetku města, jeho příspěvkových organizací a jejich pojištění odpovědnosti za újmu",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -1930,7 +1887,7 @@
       }
     },
     {
-      "id": "p-poskytnuti-dotace-z-dotacniho-fondu-libereckeho-kraje-program-c-1-1-po-0100",
+      "id": "p-poskytnuti-dotace-z-dotacniho-fondu-libereckeho-kraje-program-c-1-1-po-0128",
       "title": "Poskytnutí dotace z Dotačního fondu Libereckého kraje program č.1.1 Podpora jednotek požární ochrany obcí Libereckého kraje",
       "status": "unclassified",
       "project_type": "other",
@@ -1951,7 +1908,7 @@
       }
     },
     {
-      "id": "p-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraje-na-proje-0127",
+      "id": "p-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraje-na-proje-0096",
       "title": "Poskytnutí účelové dotace z dotačního fondu Libereckého kraje na projekt Infrastruktura pro cyklisty v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -1972,7 +1929,7 @@
       }
     },
     {
-      "id": "p-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-kara-0133",
+      "id": "p-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-kara-0080",
       "title": "Poskytnutí účelové dotace z rozpočtu Libereckého kraje na projekt Karavanové stání Koupaliště, Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -1993,7 +1950,7 @@
       }
     },
     {
-      "id": "p-poskytnuti-ucelove-neinvesticni-dotace-na-vypracovani-planu-ochrany-pr-0102",
+      "id": "p-poskytnuti-ucelove-neinvesticni-dotace-na-vypracovani-planu-ochrany-pr-0061",
       "title": "poskytnutí účelové neinvestiční dotace na vypracování plánu ochrany pro památkovou zónu města Lomnice nad Popelkou - 2. a 3. etapa",
       "status": "unclassified",
       "project_type": "other",
@@ -2014,7 +1971,7 @@
       }
     },
     {
-      "id": "p-poskytnuti-ucelove-neinvesticni-dotace-na-zavazek-verejne-sluzby-z-roz-0080",
+      "id": "p-poskytnuti-ucelove-neinvesticni-dotace-na-zavazek-verejne-sluzby-z-roz-0151",
       "title": "Poskytnutí účelové neinvestiční dotace na závazek veřejné služby z rozpočtu Libereckého kraje z finančních prostředků MPSV.",
       "status": "unclassified",
       "project_type": "other",
@@ -2035,7 +1992,7 @@
       }
     },
     {
-      "id": "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0027",
+      "id": "p-pristavba-servisniho-objektu-lomnice-nad-popelkou-0048",
       "title": "Přístavba servisního objektu, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -2056,7 +2013,7 @@
       }
     },
     {
-      "id": "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0018",
+      "id": "p-projektova-dokumentace-mistnich-komunikaci-lomnice-nad-popelkou-0043",
       "title": "Projektová dokumentace místních komunikací, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -2077,7 +2034,7 @@
       }
     },
     {
-      "id": "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0047",
+      "id": "p-rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou-0042",
       "title": "Rekonstrukce SK, DT a VSS v budově ZUŠ, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "other",
@@ -2098,7 +2055,7 @@
       }
     },
     {
-      "id": "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0019",
+      "id": "p-rekonstrukce-technologie-kotelny-v-budove-radnice-c-p-6-husovo-namesti-0033",
       "title": "Rekonstrukce technologie kotelny v budově radnice č.p. 6, Husovo náměstí v Lomnici nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "contract",
@@ -2119,7 +2076,7 @@
       }
     },
     {
-      "id": "p-rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-0055",
+      "id": "p-rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-0021",
       "title": "Rekonstrukce topného systému včetně zdroje tepla v objektu K Urnovému háji čp. 118, Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "other",
@@ -2140,7 +2097,7 @@
       }
     },
     {
-      "id": "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0028",
+      "id": "p-rekonstrukce-verejneho-osvetleni-ulice-jilemnicka-a-cast-plk-truhlare-0004",
       "title": "Rekonstrukce veřejného osvětlení- ulice Jilemnická a část Plk. Truhláře, Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -2161,7 +2118,7 @@
       }
     },
     {
-      "id": "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0036",
+      "id": "p-restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-0052",
       "title": "Restaurátorské práce na spodních částech mariánského sloupu v Lomnici nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2182,7 +2139,7 @@
       }
     },
     {
-      "id": "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0033",
+      "id": "p-revitalizace-rybnika-matous-a-jeho-okoli-v-lomnici-nad-popelkou-0050",
       "title": "Revitalizace rybníka Matouš a jeho okolí v Lomnici nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2203,7 +2160,7 @@
       }
     },
     {
-      "id": "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0002",
+      "id": "p-revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-po-0055",
       "title": "Revitalizace veřejného prostranství na hřbitově - 2. etapa, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2224,7 +2181,7 @@
       }
     },
     {
-      "id": "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0056",
+      "id": "p-rozsireni-polikliniky-lomnice-nad-popelkou-dokumentace-stavebniho-zame-0015",
       "title": "Rozšíření polikliniky Lomnice nad Popelkou - dokumentace stavebního záměru",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2245,7 +2202,7 @@
       }
     },
     {
-      "id": "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0014",
+      "id": "p-sanace-budovy-cp-61-lomnice-nad-popelkou-od-zemni-vlhkosti-0047",
       "title": "Sanace budovy čp. 61, Lomnice nad Popelkou, od zemní vlhkosti",
       "status": "plneni-smlouvy",
       "project_type": "contract",
@@ -2266,7 +2223,7 @@
       }
     },
     {
-      "id": "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0052",
+      "id": "p-sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou-0008",
       "title": "Sanace vlhkého zdiva sklepních prostor čp. 886, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2287,7 +2244,7 @@
       }
     },
     {
-      "id": "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0029",
+      "id": "p-silnice-ii-284-lomnice-nad-popelkou-ulice-5-kvetna-0041",
       "title": "Silnice II/284 Lomnice nad Popelkou, ulice 5. května",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -2308,7 +2265,7 @@
       }
     },
     {
-      "id": "p-smlouva-lomnice-nad-popelkou-a-nowogrodziec-spolecna-cesta-casem-0160",
+      "id": "p-smlouva-lomnice-nad-popelkou-a-nowogrodziec-spolecna-cesta-casem-0143",
       "title": "Smlouva : \" Lomnice nad Popelkou a Nowogrodziec-společná cesta časem \"",
       "status": "unclassified",
       "project_type": "contract",
@@ -2329,7 +2286,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-bezuplatnem-prevodu-a-o-sjednani-jinych-vecnych-prav-pozemky-0074",
+      "id": "p-smlouva-o-bezuplatnem-prevodu-a-o-sjednani-jinych-vecnych-prav-pozemky-0067",
       "title": "Smlouva o bezúplatném převodu a o sjednání jiných věcných práv, pozemky p.č.2340/15 a p.č.2340/19 vzniklé dle GP č.2112-1453/2021 v k.ú.Lomnice nad Popelkou, včetně jejich součástí a příslušenství",
       "status": "unclassified",
       "project_type": "contract",
@@ -2350,7 +2307,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-bezuplatnem-prevodu-privatizovaneho-majetku-do-vlastnictvi-o-0114",
+      "id": "p-smlouva-o-bezuplatnem-prevodu-privatizovaneho-majetku-do-vlastnictvi-o-0164",
       "title": "Smlouva o bezúplatném převodu privatizovaného majetku do vlastnictví obce - Města Lomnice nad Popelkou - nemovitost v k.ú. Rváčov (účetní hodnota převáděného majetku činí 3000,-Kč) (AVISme 2017000988)",
       "status": "unclassified",
       "project_type": "contract",
@@ -2371,7 +2328,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-bezuplatnem-prevodu-vlastnickeho-prava-se-sjednanim-jinych-v-0163",
+      "id": "p-smlouva-o-bezuplatnem-prevodu-vlastnickeho-prava-se-sjednanim-jinych-v-0092",
       "title": "Smlouva o bezúplatném převodu vlastnického práva se sjednáním jiných věcných práv - k. ú. Lomnice nad Popelkou, p. p. č. 2402/4",
       "status": "unclassified",
       "project_type": "contract",
@@ -2392,7 +2349,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-dilo-oprava-useku-mistni-komunikace-podebradova-v-lomnici-na-0073",
+      "id": "p-smlouva-o-dilo-oprava-useku-mistni-komunikace-podebradova-v-lomnici-na-0082",
       "title": "Smlouva o dílo - Oprava úseku místní komunikace Poděbradova v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2413,7 +2370,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-organizovani-verejne-sluzby-0070",
+      "id": "p-smlouva-o-organizovani-verejne-sluzby-0158",
       "title": "Smlouva o organizování veřejné služby",
       "status": "unclassified",
       "project_type": "contract",
@@ -2434,7 +2391,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-dle-nv-c-2-2023-sb-0157",
+      "id": "p-smlouva-o-poskytnuti-dotace-dle-nv-c-2-2023-sb-0111",
       "title": "Smlouva o poskytnutí dotace dle NV č. 2/2023 Sb.",
       "status": "unclassified",
       "project_type": "contract",
@@ -2455,7 +2412,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarsk-0095",
+      "id": "p-smlouva-o-poskytnuti-dotace-na-poskytovani-sluzeb-v-obecnem-hospodarsk-0060",
       "title": "Smlouva o poskytnutí dotace na poskytování služeb v obecném hospodářském zájmu z rozpočtu Libereckého kraje č. OLP/4637/2016",
       "status": "unclassified",
       "project_type": "contract",
@@ -2476,7 +2433,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-na-shp-rohanskeho-zamecku-v-lomnici-nad-po-0161",
+      "id": "p-smlouva-o-poskytnuti-dotace-na-shp-rohanskeho-zamecku-v-lomnici-nad-po-0109",
       "title": "Smlouva o poskytnutí dotace na SHP Rohanského zámečku v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2497,7 +2454,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-df-lk-nakup-ochrannych-prostredku-po-202-0162",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-df-lk-nakup-ochrannych-prostredku-po-202-0081",
       "title": "Smlouva o poskytnutí dotace z DF LK - Nákup ochranných prostředků PO 2024",
       "status": "unclassified",
       "project_type": "contract",
@@ -2518,7 +2475,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-2026-0120",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-2026-0083",
       "title": "Smlouva o poskytnutí dotace z DFLK program 1.1 – 2026",
       "status": "unclassified",
       "project_type": "contract",
@@ -2539,7 +2496,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-podpora-jednotek-pozarn-0084",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dflk-program-1-1-podpora-jednotek-pozarn-0065",
       "title": "Smlouva o poskytnutí dotace z DFLK program 1.1 – Podpora jednotek požární ochrany obcí Libereckého kraje",
       "status": "unclassified",
       "project_type": "contract",
@@ -2560,7 +2517,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-ctyrkolky-pro-jsdh-0139",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-ctyrkolky-pro-jsdh-0078",
       "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK na čtyřkolky pro JSDHO",
       "status": "unclassified",
       "project_type": "contract",
@@ -2581,7 +2538,28 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0083",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0089",
+      "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK na osobní ochranné prostředky PO",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2022-08-12",
+      "last_observed": "2022-08-12",
+      "supplier_ico": "70891508",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0115",
       "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK na osobní ochranné prostředky PO",
       "status": "unclassified",
       "project_type": "contract",
@@ -2602,28 +2580,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-osobni-ochranne-pr-0150",
-      "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK na osobní ochranné prostředky PO",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2022-08-12",
-      "last_observed": "2022-08-12",
-      "supplier_ico": "70891508",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-repasi-hasicskeho-0069",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-na-repasi-hasicskeho-0132",
       "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK na repasi hasičského vozíku",
       "status": "unclassified",
       "project_type": "contract",
@@ -2644,7 +2601,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-podpora-jednotek-poza-0066",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-podpora-jednotek-poza-0072",
       "title": "Smlouva o poskytnutí dotace z Dotačního fondu LK - Podpora jednotek požární ochrany obcí LK",
       "status": "unclassified",
       "project_type": "contract",
@@ -2665,7 +2622,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-v-oblasti-podpory-poz-0115",
+      "id": "p-smlouva-o-poskytnuti-dotace-z-dotacniho-fondu-lk-v-oblasti-podpory-poz-0144",
       "title": "Smlouva o poskytnutí dotace z dotačního fondu LK v oblasti podpory Požární ochrany na ochranné prostředky",
       "status": "unclassified",
       "project_type": "contract",
@@ -2686,7 +2643,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-individualni-dotace-mesto-lomnice-nad-popelkou-ul-0104",
+      "id": "p-smlouva-o-poskytnuti-individualni-dotace-mesto-lomnice-nad-popelkou-ul-0122",
       "title": "Smlouva o poskytnutí individuální dotace Město Lomnice nad Popelkou, ul 5. května",
       "status": "unclassified",
       "project_type": "contract",
@@ -2707,7 +2664,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-rozmnozeniny-dila-lomnice-nad-popelkou-0153",
+      "id": "p-smlouva-o-poskytnuti-rozmnozeniny-dila-lomnice-nad-popelkou-0097",
       "title": "Smlouva o poskytnutí rozmnoženiny díla - Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2728,7 +2685,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-rozpoctu-mesta-0062",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-libereckemu-kraji-z-rozpoctu-mesta-0155",
       "title": "Smlouva o poskytnutí účelové dotace Libereckému kraji z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2749,7 +2706,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-na-stavebnie-historicky-pruzkum-kr-0131",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-na-stavebnie-historicky-pruzkum-kr-0119",
       "title": "Smlouva o poskytnutí účelové dotace na stavebníě historický průzkum Křížovy vily v Lomnici nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2770,7 +2727,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-program-1-1-0135",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-program-1-1-0102",
       "title": "Smlouva o poskytnutí účelové dotace - program 1.1.",
       "status": "unclassified",
       "project_type": "contract",
@@ -2791,7 +2748,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0065",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0108",
       "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na nákup ochranných prostředků požární ochrany",
       "status": "unclassified",
       "project_type": "contract",
@@ -2802,8 +2759,8 @@
       "source_types": [
         "registr-smluv"
       ],
-      "first_observed": "2019-06-25",
-      "last_observed": "2019-06-25",
+      "first_observed": "2021-07-19",
+      "last_observed": "2021-07-19",
       "supplier_ico": "70891508",
       "procurement_signal": {
         "level": "none",
@@ -2812,28 +2769,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0068",
-      "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje, programu 8.5 Podpora předcházení vzniku odpadů, jejich opětovného použití a podpora sběru a využití bioodpadu",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2018-10-03",
-      "last_observed": "2018-10-03",
-      "supplier_ico": "70891508",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0094",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0116",
       "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje, Tělovýchova a sport - Sportovní akce",
       "status": "unclassified",
       "project_type": "contract",
@@ -2854,7 +2790,49 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0107",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0121",
+      "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje, programu 8.5 Podpora předcházení vzniku odpadů, jejich opětovného použití a podpora sběru a využití bioodpadu",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2018-10-03",
+      "last_observed": "2018-10-03",
+      "supplier_ico": "70891508",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0124",
+      "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na nákup ochranných prostředků požární ochrany",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2019-06-25",
+      "last_observed": "2019-06-25",
+      "supplier_ico": "70891508",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0140",
       "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na nákup věcných prostředků k provádění speciálních činností",
       "status": "unclassified",
       "project_type": "contract",
@@ -2875,28 +2853,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0123",
-      "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje na nákup ochranných prostředků požární ochrany",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2021-07-19",
-      "last_observed": "2021-07-19",
-      "supplier_ico": "70891508",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0149",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-libereckeho-kraj-0157",
       "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu Libereckého kraje - oblast podpory DOPRAVA program 6.1 - Podpora výstavby komunikací pro cyklisty",
       "status": "unclassified",
       "project_type": "contract",
@@ -2917,7 +2874,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-lk-programu-c-1-0098",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-dotacniho-fondu-lk-programu-c-1-0110",
       "title": "Smlouva o poskytnutí účelové dotace z Dotačního fondu LK, programu č. 1.1, na nákup ochranných prostředků",
       "status": "unclassified",
       "project_type": "contract",
@@ -2938,7 +2895,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-programu-7-2-zachranna-obnova-pa-0059",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-programu-7-2-zachranna-obnova-pa-0103",
       "title": "Smlouva o poskytnutí účelové dotace z programu 7.2 Záchranná obnova památek, MĚSTO LOMNICE NAD POPELKOU",
       "status": "unclassified",
       "project_type": "contract",
@@ -2959,7 +2916,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-7-10-0124",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-7-10-0098",
       "title": "Smlouva o poskytnutí účelové dotace z rozpočtu Libereckého kraje - 7.10 Infrastruktura cestovního ruchu - město Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -2980,7 +2937,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-lomni-0088",
+      "id": "p-smlouva-o-poskytnuti-ucelove-dotace-z-rozpoctu-libereckeho-kraje-lomni-0105",
       "title": "Smlouva o poskytnutí účelové dotace z rozpočtu Libereckého kraje - Lomnice nad Popelkou - Rekonstrukce požární zbrojnice",
       "status": "unclassified",
       "project_type": "contract",
@@ -3001,7 +2958,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-2194-2022-reko-0071",
+      "id": "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-2194-2022-reko-0100",
       "title": "Smlouva o smlouvě budoucí o zřízení služebnosti č.j. OLP/2194/2022 \"Rekonstrukce veřejného osvětlení - ulice Jičínská, Nádražní a Na Větrově, k.ú. Lomnice nad Popelkou\"",
       "status": "unclassified",
       "project_type": "contract",
@@ -3022,7 +2979,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-3553-2023-reko-0089",
+      "id": "p-smlouva-o-smlouve-budouci-o-zrizeni-sluzebnosti-c-j-olp-3553-2023-reko-0127",
       "title": "Smlouva o smlouvě budoucí o zřízení služebnosti č.j. OLP/3553/2023 - rekonstrukce veřejného osvětlení ul. Jilemnická a část plk.Truhláře, k.ú. Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
@@ -3043,7 +3000,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-spolupraci-pri-realizaci-stavebni-akce-snizeni-energeticke-n-0097",
+      "id": "p-smlouva-o-spolupraci-pri-realizaci-stavebni-akce-snizeni-energeticke-n-0059",
       "title": "Smlouva o spolupráci při realizaci stavební akce \"Snížení energetické náročnosti budovy v ulici Pivovarská 80 - Střední škola, Lomnice nad Popelkou, Antala Staška 213, p. o.\"",
       "status": "unclassified",
       "project_type": "contract",
@@ -3064,28 +3021,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0090",
-      "title": "Smlouva o spolupráci při zajištění dopravní obslužnosti Libereckého kraje na období od roku 2017 do roku 2019",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2016-11-28",
-      "last_observed": "2016-11-28",
-      "supplier_ico": "70891508",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0092",
+      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0085",
       "title": "Smlouva o spolupráci při zajištění dopravní obslužnosti Libereckého kraje na období od roku 2024 do roku 2028",
       "status": "unclassified",
       "project_type": "contract",
@@ -3106,7 +3042,7 @@
       }
     },
     {
-      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0112",
+      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0123",
       "title": "Smlouva o spolupráci při zajištění dopravní obslužnosti Libereckého kraje na období od roku 2020 do roku 2023",
       "status": "unclassified",
       "project_type": "contract",
@@ -3127,7 +3063,28 @@
       }
     },
     {
-      "id": "p-smlouva-o-vybudovani-skiagrafickeho-pracoviste-a-zajisteni-jeho-provoz-0152",
+      "id": "p-smlouva-o-spolupraci-pri-zajisteni-dopravni-obsluznosti-libereckeho-kr-0163",
+      "title": "Smlouva o spolupráci při zajištění dopravní obslužnosti Libereckého kraje na období od roku 2017 do roku 2019",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2016-11-28",
+      "last_observed": "2016-11-28",
+      "supplier_ico": "70891508",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-smlouva-o-vybudovani-skiagrafickeho-pracoviste-a-zajisteni-jeho-provoz-0069",
       "title": "Smlouva o vybudování skiagrafického pracoviště a zajištění jeho provozu + příloha č.1 a příloha č.2",
       "status": "unclassified",
       "project_type": "contract",
@@ -3148,7 +3105,7 @@
       }
     },
     {
-      "id": "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0032",
+      "id": "p-soh-a-zazemi-ps-lomnice-nad-popelkou-0020",
       "title": "SOH a zázemí PS Lomnice nad Popelkou",
       "status": "ukonceno-plneni",
       "project_type": "procurement_with_changes",
@@ -3169,7 +3126,7 @@
       }
     },
     {
-      "id": "p-statni-fond-podpory-investic-smlouva-c-3908110142-o-poskytnuti-dotace-0154",
+      "id": "p-statni-fond-podpory-investic-smlouva-c-3908110142-o-poskytnuti-dotace-0138",
       "title": "Státní fond podpory investic - Smlouva č. 3908110142 o poskytnutí dotace na úhradu nákladů na regeneraci veřejného prostranství na sídlišti dle NV č.390/2017 Sb.",
       "status": "unclassified",
       "project_type": "contract",
@@ -3190,7 +3147,28 @@
       }
     },
     {
-      "id": "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0038",
+      "id": "p-stavebni-a-malirske-prace-po-oprave-elektroinstalace-v-budove-materske-0019",
+      "title": "Stavební a malířské práce po opravě elektroinstalace v budově mateřské školy v 1. a 2.N.P. č.p. 1084, ul. Karla Čapka v Lomnici nad Popelkou",
+      "status": "ukonceno-plneni",
+      "project_type": "procurement",
+      "record_types": {
+        "tender": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "vhodne-uverejneni"
+      ],
+      "first_observed": "2024-06-27",
+      "last_observed": "2024-06-27",
+      "supplier_ico": "25298194",
+      "procurement_signal": {
+        "level": "likely",
+        "label": "Pravděpodobně souvisí se zakázkou",
+        "reason": "Název/předmět odpovídá investiční dodávce, stavebním pracím nebo jiné běžné zadavatelské dodávce; způsob výběru dodavatele z tohoto záznamu sám o sobě neplyne."
+      }
+    },
+    {
+      "id": "p-stavebni-prace-pri-vymene-oken-a-upravy-3-np-cp-61-lomnice-nad-popelko-0035",
       "title": "Stavební práce při výměně oken a úpravy 3. NP čp. 61, Lomnice nad Popelkou",
       "status": "plneni-smlouvy",
       "project_type": "contract",
@@ -3211,7 +3189,7 @@
       }
     },
     {
-      "id": "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0026",
+      "id": "p-stavebni-upravy-casti-mestske-polikliniky-v-lomnici-nad-popelkou-cp-86-0049",
       "title": "Stavební úpravy části městské polikliniky v Lomnici nad Popelkou čp. 866, ul. Obránců míru, čekárna stomatologické praxe",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -3232,7 +3210,7 @@
       }
     },
     {
-      "id": "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0035",
+      "id": "p-tylovo-divadlo-lomnice-nad-popelkou-dokumentace-stavebniho-zameru-0051",
       "title": "Tylovo divadlo Lomnice nad Popelkou - dokumentace stavebního záměru",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -3253,7 +3231,7 @@
       }
     },
     {
-      "id": "p-ucelova-dotace-na-projekt-porizeni-domacich-komposteru-0117",
+      "id": "p-ucelova-dotace-na-projekt-porizeni-domacich-komposteru-0136",
       "title": "Účelová dotace na projekt \"Pořízení domácích kompostérů\"",
       "status": "unclassified",
       "project_type": "other",
@@ -3274,7 +3252,7 @@
       }
     },
     {
-      "id": "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-dotacniho-programu-podpora-0067",
+      "id": "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-dotacniho-programu-podpora-0077",
       "title": "účelová dotace z rozpočtu Libereckého kraje, dotačního programu Podpora sportovní infrastruktury v Libereckém kraji na projekt \"Osvětlení sportovní haly u ZŠ v Lomnici nad Popelkou\"",
       "status": "unclassified",
       "project_type": "other",
@@ -3295,7 +3273,7 @@
       }
     },
     {
-      "id": "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-rekonstrukce-mu-0063",
+      "id": "p-ucelova-dotace-z-rozpoctu-libereckeho-kraje-na-projekt-rekonstrukce-mu-0148",
       "title": "účelová dotace z rozpočtu Libereckého kraje na projekt \"Rekonstrukce multifunkčního hřiště při ZŠ T.G.Masaryka v Lomnici nad Popelkou\"",
       "status": "unclassified",
       "project_type": "other",
@@ -3316,7 +3294,7 @@
       }
     },
     {
-      "id": "p-verejne-osvetleni-0015",
+      "id": "p-verejne-osvetleni-0027",
       "title": "Veřejné osvětlení",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -3337,7 +3315,28 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-lomnice-nad-popel-0155",
+      "id": "p-verejne-osvetleni-v-ul-karla-capka-lomnice-nad-popelkou-1-cast-0002",
+      "title": "Veřejné osvětlení v ul. Karla Čapka, Lomnice nad Popelkou, 1. část",
+      "status": "ukonceno-plneni",
+      "project_type": "contract_with_changes",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "vhodne-uverejneni"
+      ],
+      "first_observed": "2021-04-26",
+      "last_observed": "2021-04-26",
+      "supplier_ico": "25937499",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-lomnice-nad-popel-0162",
       "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace - Lomnice nad Popelkou - bytová zóna BM3 a BK2",
       "status": "unclassified",
       "project_type": "contract",
@@ -3358,91 +3357,7 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0072",
-      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice n. P.",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2016-12-05",
-      "last_observed": "2016-12-05",
-      "supplier_ico": "49295934",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0077",
-      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - obnova vodovodu v Želechách",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2026-06-25",
-      "last_observed": "2026-06-25",
-      "supplier_ico": "49295934",
-      "procurement_signal": {
-        "level": "likely",
-        "label": "Pravděpodobně souvisí se zakázkou",
-        "reason": "Název/předmět odpovídá investiční dodávce, stavebním pracím nebo jiné běžné zadavatelské dodávce; způsob výběru dodavatele z tohoto záznamu sám o sobě neplyne."
-      }
-    },
-    {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0079",
-      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2023-11-06",
-      "last_observed": "2023-11-06",
-      "supplier_ico": "49295934",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0091",
-      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2025-12-15",
-      "last_observed": "2025-12-15",
-      "supplier_ico": "49295934",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0103",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0062",
       "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - rekonstrukce vodohospodářských sítí a následná obnova ulice 5. května",
       "status": "unclassified",
       "project_type": "contract",
@@ -3463,7 +3378,7 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0121",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0064",
       "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou na akci Lomnice n. P. - Obnova VH sítí v ulici Sportovců",
       "status": "unclassified",
       "project_type": "contract",
@@ -3484,28 +3399,7 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0147",
-      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
-      "status": "unclassified",
-      "project_type": "contract",
-      "record_types": {
-        "contract": 1
-      },
-      "source_count": 1,
-      "source_types": [
-        "registr-smluv"
-      ],
-      "first_observed": "2020-11-30",
-      "last_observed": "2020-11-30",
-      "supplier_ico": "49295934",
-      "procurement_signal": {
-        "level": "none",
-        "label": "Bez rozpoznané vazby na zakázku",
-        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
-      }
-    },
-    {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0151",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0091",
       "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
       "status": "unclassified",
       "project_type": "contract",
@@ -3526,8 +3420,8 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0109",
-      "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0107",
+      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
       "record_types": {
@@ -3537,8 +3431,8 @@
       "source_types": [
         "registr-smluv"
       ],
-      "first_observed": "2017-03-23",
-      "last_observed": "2017-03-23",
+      "first_observed": "2023-11-06",
+      "last_observed": "2023-11-06",
       "supplier_ico": "49295934",
       "procurement_signal": {
         "level": "none",
@@ -3547,8 +3441,8 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0111",
-      "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou na realizaci oprav Lomnice nad Popelkou - oprava VH sítí v ul. Za školou a Lomnice nad Popelkou - rekonstrukce VH sítí v ul. Karla Čapka",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0117",
+      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
       "status": "unclassified",
       "project_type": "contract",
       "record_types": {
@@ -3558,8 +3452,50 @@
       "source_types": [
         "registr-smluv"
       ],
-      "first_observed": "2018-05-14",
-      "last_observed": "2018-05-14",
+      "first_observed": "2025-12-15",
+      "last_observed": "2025-12-15",
+      "supplier_ico": "49295934",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0129",
+      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice n. P.",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2016-12-05",
+      "last_observed": "2016-12-05",
+      "supplier_ico": "49295934",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0141",
+      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - obnova vodovodu v Želechách",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2026-06-25",
+      "last_observed": "2026-06-25",
       "supplier_ico": "49295934",
       "procurement_signal": {
         "level": "likely",
@@ -3568,7 +3504,28 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0143",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0142",
+      "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2020-11-30",
+      "last_observed": "2020-11-30",
+      "supplier_ico": "49295934",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0076",
       "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou na akci Lomnice n. P. - oprava vodovodu Hrádka",
       "status": "unclassified",
       "project_type": "contract",
@@ -3589,7 +3546,49 @@
       }
     },
     {
-      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0156",
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0093",
+      "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou na realizaci oprav Lomnice nad Popelkou - oprava VH sítí v ul. Za školou a Lomnice nad Popelkou - rekonstrukce VH sítí v ul. Karla Čapka",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2018-05-14",
+      "last_observed": "2018-05-14",
+      "supplier_ico": "49295934",
+      "procurement_signal": {
+        "level": "likely",
+        "label": "Pravděpodobně souvisí se zakázkou",
+        "reason": "Název/předmět odpovídá investiční dodávce, stavebním pracím nebo jiné běžné zadavatelské dodávce; způsob výběru dodavatele z tohoto záznamu sám o sobě neplyne."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0126",
+      "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou",
+      "status": "unclassified",
+      "project_type": "contract",
+      "record_types": {
+        "contract": 1
+      },
+      "source_count": 1,
+      "source_types": [
+        "registr-smluv"
+      ],
+      "first_observed": "2017-03-23",
+      "last_observed": "2017-03-23",
+      "supplier_ico": "49295934",
+      "procurement_signal": {
+        "level": "none",
+        "label": "Bez rozpoznané vazby na zakázku",
+        "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      }
+    },
+    {
+      "id": "p-verejnopravni-smlouva-o-poskytnuti-neinvesticni-dotace-z-rozpoctu-mest-0146",
       "title": "Veřejnoprávní smlouva o poskytnutí neinvestiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad Popelkou - Košov - obnova vodovodu",
       "status": "unclassified",
       "project_type": "contract",
@@ -3610,7 +3609,7 @@
       }
     },
     {
-      "id": "p-verejnopravnmi-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0145",
+      "id": "p-verejnopravnmi-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0160",
       "title": "Veřejnoprávnmí smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Prodloužení sítí technické infrastruktury pro budoucí rozvojovou lokalitu BM8",
       "status": "unclassified",
       "project_type": "contract",
@@ -3631,7 +3630,7 @@
       }
     },
     {
-      "id": "p-vo-kosov-podzemni-cast-0048",
+      "id": "p-vo-kosov-podzemni-cast-0057",
       "title": "VO Košov - podzemní část",
       "status": "plneni-smlouvy",
       "project_type": "procurement",
@@ -3652,7 +3651,7 @@
       }
     },
     {
-      "id": "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0020",
+      "id": "p-vydani-obrazove-publikace-lomnice-nad-popelkou-historie-skolstvi-0029",
       "title": "Vydání obrazové publikace Lomnice nad Popelkou - historie školství",
       "status": "ukonceno-plneni",
       "project_type": "procurement",
@@ -3673,7 +3672,7 @@
       }
     },
     {
-      "id": "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0053",
+      "id": "p-vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz-0012",
       "title": "Výměna oken ZUŠ Lomnice nad Popelkou - dodávka a montáž",
       "status": "ukonceno-plneni",
       "project_type": "other",
@@ -3694,7 +3693,7 @@
       }
     },
     {
-      "id": "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0034",
+      "id": "p-zabezpeceni-technickeho-dozoru-stavebnika-na-stavbe-depozitar-u-muzea-0046",
       "title": "Zabezpečení technického dozoru stavebníka na stavbě „Depozitář u muzea v Lomnici nad Popelkou\"",
       "status": "plneni-smlouvy",
       "project_type": "contract",
@@ -3715,7 +3714,7 @@
       }
     },
     {
-      "id": "p-zmena-vyse-celkove-neinvesticni-alokace-kterou-lze-pouzit-vyhradne-na-0078",
+      "id": "p-zmena-vyse-celkove-neinvesticni-alokace-kterou-lze-pouzit-vyhradne-na-0156",
       "title": "Změna výše celkové neinvestiční alokace, kterou lze použít výhradně na provoz základních činností organizace, tj. na úhradu nákladů souvisejících s poskytováním základních činností veřejné služby.",
       "status": "unclassified",
       "project_type": "other",
@@ -3736,7 +3735,7 @@
       }
     },
     {
-      "id": "p-zmena-vyse-celkove-neinvesticni-alokace-vyhradne-na-pouziti-na-provoz-0146",
+      "id": "p-zmena-vyse-celkove-neinvesticni-alokace-vyhradne-na-pouziti-na-provoz-0063",
       "title": "Změna výše celkové neinvestiční alokace výhradně na použití na provoz základních činností organizace, tj. na úhradu nákladů souvisejících s poskytováním základních činností veřejné služby.",
       "status": "unclassified",
       "project_type": "other",

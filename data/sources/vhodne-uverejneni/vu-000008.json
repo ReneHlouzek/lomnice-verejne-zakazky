@@ -74,7 +74,7 @@
       "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
     }
   ],
-  "xml_file": "data/xml/20260110_20261221.xml",
+  "xml_file": "data/xml/20260110_20261224.xml",
   "raw": {
     "source": "vhodne-uverejneni",
     "source_id": "P26V00002929",
@@ -141,6 +141,6 @@
         "label": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění"
       }
     ],
-    "xml_file": "data/xml/20260110_20261221.xml"
+    "xml_file": "data/xml/20260110_20261224.xml"
   }
 }

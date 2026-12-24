@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 172,
+  "documents_analyzed": 176,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4470,6 +4470,35 @@
     },
     {
       "source": "vhodne-uverejneni",
+      "source_id": "P26V00001385",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/modernizace-uceben-zus-dodavky",
+      "title": "Modernizace UČEBEN ZUŠ - dodávky",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00001385/010.txt",
+      "text_chars": 6945,
+      "document_types": [
+        "contract",
+        "addendum"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 1,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "24.08.2026"
+      ],
+      "snippets": [
+        "etail dokumentu # Detail dokumentu ## Výpis systémových zpráv ## Detail dokumentu ### Dodatek č. 1 - ČÁST A Smlouva, její změny a dodatky | Velikost | Staženo | Zveřejněno | Změněno | | --- | --- | --- | --- | | 1.3 MB | 12x | 24.08.2026 08:29:43 | 24.08.2026 08:59:18 | [**Soubor ke stažení**Dodatek_c1.pdf](https://www.vhodne-uverejneni.cz/i"
+      ]
+    },
+    {
+      "source": "vhodne-uverejneni",
       "source_id": "P26V00002162",
       "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
       "title": "Veřejné osvětlení",
@@ -5353,6 +5382,28 @@
     },
     {
       "source": "vhodne-uverejneni",
+      "source_id": "P26V00003724",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz",
+      "title": "Výměna oken ZUŠ Lomnice nad Popelkou - dodávka a montáž",
+      "document_name": "Výše skutečně uhrazené ceny za plnění VZ",
+      "text_file": "data/documents/P26V00003724/005.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
       "source_id": "P26V00004395",
       "source_url": "https://www.vhodne-uverejneni.cz/zakazka/oprava-povrchu-komunikace-rvacov-ii-etapa-lomnice-nad-popelkou",
       "title": "Oprava povrchu komunikace Rváčov - II. etapa, Lomnice nad Popelkou",
@@ -5447,6 +5498,30 @@
     },
     {
       "source": "vhodne-uverejneni",
+      "source_id": "P26V00004399",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-topneho-systemu-vcetne-zdroje-tepla-v-objektu-k-urnovemu-haji-cp-118-lomnice-nad-popelkou",
+      "title": "Rekonstrukce topného systému včetně zdroje tepla v objektu K Urnovému háji čp. 118, Lomnice nad Popelkou",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00004399/003.txt",
+      "text_chars": 1679,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
       "source_id": "P26V00004533",
       "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou",
       "title": "Rekonstrukce SK, DT a VSS v budově ZUŠ, Lomnice nad Popelkou",
@@ -5476,6 +5551,30 @@
       "title": "Rekonstrukce SK, DT a VSS v budově ZUŠ, Lomnice nad Popelkou",
       "document_name": "Smlouva, její změny a dodatky",
       "text_file": "data/documents/P26V00004533/002.txt",
+      "text_chars": 1679,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00004533",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-sk-dt-a-vss-v-budove-zus-lomnice-nad-popelkou",
+      "title": "Rekonstrukce SK, DT a VSS v budově ZUŠ, Lomnice nad Popelkou",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00004533/004.txt",
       "text_chars": 1679,
       "document_types": [
         "contract"
