@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 176,
+  "documents_analyzed": 177,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4201,6 +4201,30 @@
       "title": "Stavební práce při výměně oken a úpravy 3. NP čp. 61, Lomnice nad Popelkou",
       "document_name": "Smlouva, její změny a dodatky",
       "text_file": "data/documents/P26-REG-105575/004.txt",
+      "text_chars": 1679,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26-REG-105575",
+      "source_url": "https://www.vhodne-uverejneni.cz/index.php?a=detail&contract=105575&h=contractsregister&m=xenorders",
+      "title": "Stavební práce při výměně oken a úpravy 3. NP čp. 61, Lomnice nad Popelkou",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26-REG-105575/006.txt",
       "text_chars": 1679,
       "document_types": [
         "contract"
