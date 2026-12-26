@@ -134,7 +134,7 @@
             "label": "Smlouva, její změny a dodatky"
           }
         ],
-        "xml_file": "data/xml/20260110_20261225.xml",
+        "xml_file": "data/xml/20260110_20261226.xml",
         "raw": {
           "source": "vhodne-uverejneni",
           "source_id": "P26V00001118",
@@ -189,7 +189,7 @@
               "label": "Smlouva, její změny a dodatky"
             }
           ],
-          "xml_file": "data/xml/20260110_20261225.xml"
+          "xml_file": "data/xml/20260110_20261226.xml"
         },
         "_source_file": "data/sources/vhodne-uverejneni/vu-000020.json"
       }
