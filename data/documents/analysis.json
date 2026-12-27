@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 177,
+  "documents_analyzed": 178,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -5402,6 +5402,33 @@
       },
       "amounts_czk": [],
       "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00003724",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-oken-zus-lomnice-nad-popelkou-dodavka-a-montaz",
+      "title": "Výměna oken ZUŠ Lomnice nad Popelkou - dodávka a montáž",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00003724/004.txt",
+      "text_chars": 6684,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "05.06.2026",
+        "15.10.2026"
+      ],
       "snippets": []
     },
     {
