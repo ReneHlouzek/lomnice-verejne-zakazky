@@ -1,22 +1,22 @@
 {
   "id": "p-verejnopravni-smlouva-o-poskytnuti-investicni-dotace-z-rozpoctu-mesta-0091",
-  "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
+  "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
   "buyer_ico": "00275905",
   "status": "unclassified",
   "project_type": "contract",
   "canonical": {
-    "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
+    "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
     "supplier_ico": "49295934",
     "identifiers": [],
     "lifecycle": {
       "events": [
         {
-          "date": "2022-09-22",
+          "date": "2025-12-15",
           "type": "contract",
           "source": "registr-smluv",
-          "source_id": "20244341",
-          "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
-          "price": 500000.0
+          "source_id": "33854281",
+          "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
+          "price": 565000.0
         }
       ],
       "event_count": 1,
@@ -32,17 +32,17 @@
       "reason": "V dostupném textu nebyl nalezen dostatečný signál."
     },
     "dates": {
-      "first_observed": "2022-09-22",
-      "last_observed": "2022-09-22"
+      "first_observed": "2025-12-15",
+      "last_observed": "2025-12-15"
     },
     "financial": {
       "observed_prices": [
-        500000.0
+        565000.0
       ],
       "observed_vat_included_prices": [],
       "expected_values": [],
-      "initial_contract_price": 500000.0,
-      "latest_observed_price": 500000.0,
+      "initial_contract_price": 565000.0,
+      "latest_observed_price": 565000.0,
       "expected_to_contract_ratio": null
     },
     "procurement": {
@@ -64,53 +64,53 @@
   },
   "sources": [
     {
-      "source_file": "data/sources/registr-smluv/rs-000064.json",
-      "source_id": "20244341",
+      "source_file": "data/sources/registr-smluv/rs-000095.json",
+      "source_id": "33854281",
       "record": {
         "source": "registr-smluv",
-        "source_id": "20244341",
-        "version_id": "21747561",
-        "source_url": "https://smlouvy.gov.cz/smlouva/21747561",
-        "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
+        "source_id": "33854281",
+        "version_id": "36079169",
+        "source_url": "https://smlouvy.gov.cz/smlouva/36079169",
+        "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
         "buyer_ico": "00275905",
         "supplier_ico": "49295934",
         "supplier_name": "Vodohospodářské sdružení Turnov",
         "contract_number": null,
         "related_contract_ids": [],
         "related_contract_numbers": [],
-        "date": "2022-09-22",
-        "signed_date": "2022-09-22",
+        "date": "2025-12-15",
+        "signed_date": "2025-12-15",
         "published": null,
-        "price": 500000.0,
+        "price": 565000.0,
         "status": null,
         "raw": {
           "source": "registr-smluv",
-          "source_id": "20244341",
-          "version_id": "21747561",
-          "source_url": "https://smlouvy.gov.cz/smlouva/21747561",
-          "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
+          "source_id": "33854281",
+          "version_id": "36079169",
+          "source_url": "https://smlouvy.gov.cz/smlouva/36079169",
+          "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
           "buyer_ico": "00275905",
           "supplier_ico": "49295934",
           "contract_number": "",
           "related_contract_ids": [],
           "related_contract_numbers": [],
-          "date": "2022-09-22",
-          "signed_date": "2022-09-22",
+          "date": "2025-12-15",
+          "signed_date": "2025-12-15",
           "published": "",
-          "price": "500000",
-          "value": "500000",
+          "price": "565000",
+          "value": "565000",
           "publisher": "",
-          "subject": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
+          "subject": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
           "counterparty": "Vodohospodářské sdružení Turnov",
-          "detail_url": "https://smlouvy.gov.cz/smlouva/21747561",
+          "detail_url": "https://smlouvy.gov.cz/smlouva/36079169",
           "attachments": [
             {
-              "url": "https://smlouvy.gov.cz/smlouva/soubor/27098041/LOM_PD_Ve%C5%99ejnopr%C3%A1vn%C3%AD%20s.%20in.%20dotace.doc",
-              "name": "LOM_PD_Ve%C5%99ejnopr%C3%A1vn%C3%AD%20s.%20in.%20dotace.doc"
+              "url": "https://smlouvy.gov.cz/smlouva/soubor/43749505/ve%C5%99ejnopr.%20sml.docx",
+              "name": "ve%C5%99ejnopr.%20sml.docx"
             }
           ]
         },
-        "_source_file": "data/sources/registr-smluv/rs-000064.json"
+        "_source_file": "data/sources/registr-smluv/rs-000095.json"
       }
     }
   ],
@@ -128,23 +128,23 @@
     ],
     "timeline": [
       {
-        "date": "2022-09-22",
+        "date": "2025-12-15",
         "event": "contract",
         "price_semantics": "contract_price_observation",
         "source": "registr-smluv",
-        "source_id": "20244341",
-        "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou - Lomnice nad popekou - obnva vodovdou a kanalizace Jilemnická ulice",
-        "price": 500000.0,
+        "source_id": "33854281",
+        "title": "Veřejnoprávní smlouva o poskytnutí investiční dotace z rozpočtu města Lomnice nad Popelkou",
+        "price": 565000.0,
         "deadline": null
       }
     ],
     "financial": {
-      "baseline_price": 500000.0,
-      "current_observed_price": 500000.0,
+      "baseline_price": 565000.0,
+      "current_observed_price": 565000.0,
       "absolute_change": 0.0,
       "percent_change": null,
       "observed_prices": [
-        500000.0
+        565000.0
       ],
       "addendum_count": 0,
       "observed_addenda_count": 0,
@@ -155,12 +155,12 @@
       "source_count": 1,
       "supplier_count": 1,
       "price_values": [
-        500000.0
+        565000.0
       ],
       "declared_document_counts": [],
       "declared_document_count": 0,
       "date_values": [
-        "2022-09-22"
+        "2025-12-15"
       ],
       "document_count": 0,
       "document_coverage_gap": 0,
