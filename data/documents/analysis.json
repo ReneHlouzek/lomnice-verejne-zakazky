@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "documents_analyzed": 178,
+  "documents_analyzed": 202,
   "method": "Pravidlová extrakce z textu PDF; nejde o právní ani ekonomické hodnocení.",
   "documents": [
     {
@@ -4271,6 +4271,28 @@
       "source_id": "P26V00001118",
       "source_url": "https://www.vhodne-uverejneni.cz/zakazka/sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou",
       "title": "Sanace vlhkého zdiva sklepních prostor čp. 886, Lomnice nad Popelkou",
+      "document_name": "Výše skutečně uhrazené ceny za plnění VZ",
+      "text_file": "data/documents/P26V00001118/002.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00001118",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/sanace-vlhkeho-zdiva-sklepnich-prostor-cp-886-lomnice-nad-popelkou",
+      "title": "Sanace vlhkého zdiva sklepních prostor čp. 886, Lomnice nad Popelkou",
       "document_name": "Smlouva, její změny a dodatky",
       "text_file": "data/documents/P26V00001118/004.txt",
       "text_chars": 5633,
@@ -5016,6 +5038,553 @@
       "title": "Veřejné osvětlení",
       "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
       "text_file": "data/documents/P26V00002162/023.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00002162/024.txt",
+      "text_chars": 5468,
+      "document_types": [
+        "contract",
+        "addendum"
+      ],
+      "signals": {
+        "contract": 1,
+        "addendum": 1,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "10.12.2026"
+      ],
+      "snippets": [
+        "etail dokumentu # Detail dokumentu ## Výpis systémových zpráv ## Detail dokumentu ### Dodatek č. 1 Smlouva, její změny a dodatky | Velikost | Staženo | Zveřejněno | Změněno | | --- | --- | --- | --- | | 3.82 MB | 4x | 10.12.2026 08:19:43 | 10.12.2026 08:19:43 | [**Soubor ke stažení**Dodatek č.1_A.pdf](https://www.vhodne-uverejneni.cz/index.p"
+      ]
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Písemná zpráva zadavatele",
+      "text_file": "data/documents/P26V00002162/025.txt",
+      "text_chars": 5492,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "08.07.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00002162/026.txt",
+      "text_chars": 5478,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 2,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "08.07.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Smlouva, její změny a dodatky",
+      "text_file": "data/documents/P26V00002162/027.txt",
+      "text_chars": 5498,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 2,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "08.07.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Oznámení o výběru nejvhodnější nabídky",
+      "text_file": "data/documents/P26V00002162/028.txt",
+      "text_chars": 5518,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "08.06.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Oznámení o výběru nejvhodnější nabídky",
+      "text_file": "data/documents/P26V00002162/029.txt",
+      "text_chars": 5523,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "08.06.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/030.txt",
+      "text_chars": 5518,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "11.05.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/031.txt",
+      "text_chars": 5508,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "07.05.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/032.txt",
+      "text_chars": 5534,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "07.05.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/033.txt",
+      "text_chars": 5530,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "07.05.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/034.txt",
+      "text_chars": 5540,
+      "document_types": [
+        "contract"
+      ],
+      "signals": {
+        "contract": 2,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "07.05.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/035.txt",
+      "text_chars": 5552,
+      "document_types": [
+        "budget"
+      ],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 2,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "07.05.2026"
+      ],
+      "snippets": [
+        "il dokumentu ## Výpis systémových zpráv ## Detail dokumentu ### Příloha č. 4 položkový rozpočet - oprava 1 Vysvětlení, doplnění, změna zadávací dokumentace | Velikost | Staženo | Zveřejněno | Změněno | | --- | --- | --- | --- | | 34.51 KB | 45x | 07.05.2026 15:22:32 | 07.05.2026 15:22:32 | [**Soubor ke stažení**Priloha_c_4_polozkovy_rozpocet_"
+      ]
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/036.txt",
+      "text_chars": 5508,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [
+        "23.04.2026"
+      ],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/038.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Vysvětlení, doplnění, změna zadávací dokumentace",
+      "text_file": "data/documents/P26V00002162/039.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Výzva",
+      "text_file": "data/documents/P26V00002162/040.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/041.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/042.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/043.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/044.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/045.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/046.txt",
+      "text_chars": 1679,
+      "document_types": [],
+      "signals": {
+        "contract": 0,
+        "addendum": 0,
+        "budget": 0,
+        "change_sheet": 0,
+        "grant": 0,
+        "tender": 0,
+        "deadline": 0
+      },
+      "amounts_czk": [],
+      "dates": [],
+      "snippets": []
+    },
+    {
+      "source": "vhodne-uverejneni",
+      "source_id": "P26V00002162",
+      "source_url": "https://www.vhodne-uverejneni.cz/zakazka/verejne-osvetleni-11",
+      "title": "Veřejné osvětlení",
+      "document_name": "Zadávací a kvalifikační dokumentace, prohlídka místa plnění",
+      "text_file": "data/documents/P26V00002162/047.txt",
       "text_chars": 1679,
       "document_types": [],
       "signals": {

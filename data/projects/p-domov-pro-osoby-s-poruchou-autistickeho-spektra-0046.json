@@ -2,23 +2,23 @@
   "id": "p-domov-pro-osoby-s-poruchou-autistickeho-spektra-0046",
   "title": "Domov pro osoby s poruchou autistického spektra",
   "buyer_ico": "00275905",
-  "status": "ukonceno-plneni",
+  "status": "zruseno",
   "project_type": "procurement",
   "canonical": {
     "title": "Domov pro osoby s poruchou autistického spektra",
     "supplier_ico": null,
     "identifiers": [
-      "P20V00009092"
+      "P20V00007053"
     ],
     "lifecycle": {
       "events": [
         {
-          "date": "2020-11-03",
+          "date": "2020-09-08",
           "type": "tender",
           "source": "vhodne-uverejneni",
-          "source_id": "P20V00009092",
+          "source_id": "P20V00007053",
           "title": "Domov pro osoby s poruchou autistického spektra",
-          "price": 22268016.11
+          "price": null
         }
       ],
       "event_count": 1,
@@ -29,13 +29,13 @@
     },
     "project_type": "procurement",
     "procurement_signal": {
-      "level": "none",
-      "label": "Bez rozpoznané vazby na zakázku",
-      "reason": "V dostupném textu nebyl nalezen dostatečný signál."
+      "level": "explicit",
+      "label": "Výslovná vazba na veřejnou zakázku",
+      "reason": "Zdrojový text obsahuje přímou zmínku o veřejné zakázce, výběru nebo zadávacím řízení."
     },
     "dates": {
-      "first_observed": "2020-11-03",
-      "last_observed": "2020-11-03"
+      "first_observed": "2020-09-08",
+      "last_observed": "2020-09-08"
     },
     "financial": {
       "observed_prices": [],
@@ -64,22 +64,22 @@
   },
   "sources": [
     {
-      "source_file": "data/sources/vhodne-uverejneni/vu-000075.json",
-      "source_id": "P20V00009092",
+      "source_file": "data/sources/vhodne-uverejneni/vu-000037.json",
+      "source_id": "P20V00007053",
       "record": {
         "source": "vhodne-uverejneni",
-        "source_id": "P20V00009092",
-        "procurement_id": "P20V00009092",
-        "source_url": "https://www.vhodne-uverejneni.cz/zakazka/domov-pro-osoby-s-poruchou-autistickeho-spektra",
+        "source_id": "P20V00007053",
+        "procurement_id": "P20V00007053",
+        "source_url": "https://www.vhodne-uverejneni.cz/zakazka/domov-pro-osoby-s-poruchou-autistickeho-spektra-1",
         "title": "Domov pro osoby s poruchou autistického spektra",
         "buyer_ico": "00275905",
         "supplier_ico": null,
         "supplier_name": null,
-        "date": "2020-11-03",
-        "price": 22268016.11,
+        "date": "2020-09-08",
+        "price": null,
         "expected_value": null,
         "price_vat_included": null,
-        "status": "ukončeno plnění smlouvy",
+        "status": "zakázka byla zrušena (Vyhodnocování)",
         "type": "tender",
         "procurement_regime": null,
         "procurement_procedure": null,
@@ -101,26 +101,26 @@
         "official_xml_available": false,
         "verified_web": true,
         "verified_at": null,
-        "verification_source": "Official PVU procurement detail",
+        "verification_source": "Official PVU profile/detail; procurement history contains cancelled and later proceedings",
         "xml_documents": [],
         "xml_file": null,
         "raw": {
           "source": "vhodne-uverejneni",
-          "source_id": "P20V00009092",
-          "procurement_id": "P20V00009092",
-          "source_url": "https://www.vhodne-uverejneni.cz/zakazka/domov-pro-osoby-s-poruchou-autistickeho-spektra",
+          "source_id": "P20V00007053",
+          "procurement_id": "P20V00007053",
+          "source_url": "https://www.vhodne-uverejneni.cz/zakazka/domov-pro-osoby-s-poruchou-autistickeho-spektra-1",
           "title": "Domov pro osoby s poruchou autistického spektra",
           "buyer_ico": "00275905",
           "supplier_ico": null,
           "supplier_name": null,
-          "date": "2020-11-03",
+          "date": "2020-09-08",
           "price": null,
-          "status": "ukončeno plnění smlouvy",
+          "status": "zakázka byla zrušena (Vyhodnocování)",
           "type": "tender",
           "verified_web": true,
-          "verification_source": "Official PVU procurement detail"
+          "verification_source": "Official PVU profile/detail; procurement history contains cancelled and later proceedings"
         },
-        "_source_file": "data/sources/vhodne-uverejneni/vu-000075.json"
+        "_source_file": "data/sources/vhodne-uverejneni/vu-000037.json"
       }
     }
   ],
@@ -138,24 +138,22 @@
     ],
     "timeline": [
       {
-        "date": "2020-11-03",
+        "date": "2020-09-08",
         "event": "tender",
         "price_semantics": "unspecified_source_amount",
         "source": "vhodne-uverejneni",
-        "source_id": "P20V00009092",
+        "source_id": "P20V00007053",
         "title": "Domov pro osoby s poruchou autistického spektra",
-        "price": 22268016.11,
+        "price": null,
         "deadline": null
       }
     ],
     "financial": {
       "baseline_price": null,
-      "current_observed_price": 22268016.11,
+      "current_observed_price": null,
       "absolute_change": null,
       "percent_change": null,
-      "observed_prices": [
-        22268016.11
-      ],
+      "observed_prices": [],
       "addendum_count": 0,
       "observed_addenda_count": 0,
       "declared_addenda_count": 0,
@@ -164,13 +162,11 @@
     "metrics": {
       "source_count": 1,
       "supplier_count": 0,
-      "price_values": [
-        22268016.11
-      ],
+      "price_values": [],
       "declared_document_counts": [],
       "declared_document_count": 0,
       "date_values": [
-        "2020-11-03"
+        "2020-09-08"
       ],
       "document_count": 0,
       "document_coverage_gap": 0,
