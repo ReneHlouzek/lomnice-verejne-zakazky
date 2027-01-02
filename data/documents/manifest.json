@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:21:54Z",
+  "updated_at": "2027-01-02T10:31:58Z",
   "pages_checked": 35,
   "declared_documents": 103,
   "documents_discovered": 105,
@@ -54,7 +54,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/obnova-telocvicen-pri-zs-t-g-masaryka-v-lomnici-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -64,7 +64,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/pristavba-servisniho-objektu-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -74,7 +74,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/instalace-domovniho-telefonu-a-rozvodu-strukturovane-kabelaze-nnp-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -164,7 +164,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/revitalizace-verejneho-prostranstvi-na-hrbitove-2-etapa-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -174,7 +174,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/opravy-mistnich-komunikaci-ve-meste-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -259,7 +259,7 @@
           "index": 5,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3933836",
-          "sha256": "192c9acaec1cc7117fd7f84b0e0f1691e687a7933faeac245bcb8209fc8a3487",
+          "sha256": "f196bcbb98c85d8cfa4470a35e145e04bcd23ce4c27305b6df460fdc77168f38",
           "bytes": 20271,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -313,7 +313,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00001118/002.txt"
+          "text_file": "data/documents/P26V00001118/002.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 3,
@@ -324,7 +325,8 @@
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
           "text_available": false,
-          "text_chars": 0
+          "text_chars": 0,
+          "status": "retained_from_previous_run"
         },
         {
           "index": 4,
@@ -458,7 +460,7 @@
           "index": 8,
           "label": "Výše skutečně uhrazené ceny za plnění VZ",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931158",
-          "sha256": "ce142dc4540f9dba8cfdb740790398f803eebd9a1d78eae7bd28225c049b65d9",
+          "sha256": "baf0ea079e2d18434a130c8af2b5a4e9036156676a6fc2c238ab7c4b856eb455",
           "bytes": 20187,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -469,7 +471,7 @@
           "index": 9,
           "label": "Výše skutečně uhrazené ceny za plnění VZ",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931159",
-          "sha256": "f5813741c044c5fc206480b04a8707201f5be3c17087bccbf0db6df6c0e0e0e6",
+          "sha256": "515f078d537db15d71ba0516ae1f8c427787bb25773a0787c6c8412edd3f6a39",
           "bytes": 20189,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -493,7 +495,7 @@
           "index": 11,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931164",
-          "sha256": "496b901cff2244b51e2d11e6ba89d15aac2d0a4d9b13f575f940b0bd47a51da5",
+          "sha256": "d95126ad3624f471a9c419418ba97bb45ee5abf16149b2819ebbcce2a1cd3ebf",
           "bytes": 22159,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -504,7 +506,7 @@
           "index": 12,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931165",
-          "sha256": "4b748e93bf5e79a87ac1b294c25a5771a1760fe7025a3568b0f8cba5ebb96504",
+          "sha256": "b31821ec9b3d86f57234d2cca856970813f43520fa0c9e5392d8d62313f53e88",
           "bytes": 20172,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -515,7 +517,7 @@
           "index": 13,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931166",
-          "sha256": "faa1947e7a4bc5efe0fc2f20916245fde70334b689608e462b8675a41dfad28e",
+          "sha256": "72d9cc8aa12334310d352af42ec71caa02d0f672086b8cadd074ce7abf9a4f75",
           "bytes": 20171,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -526,7 +528,7 @@
           "index": 14,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931167",
-          "sha256": "dba92d19329665fb513f241080eeaffeee1f5e25f240efb5fc21baa481f6fb48",
+          "sha256": "9583ca3aa65658892677923f7599c20836adb63216a034d151c8c7e3e4945f2c",
           "bytes": 20174,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -537,7 +539,7 @@
           "index": 15,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931168",
-          "sha256": "c2617e50598afd097e86dedef1b4eef5e8e6955e46387be219c151bbc25b0130",
+          "sha256": "b0a3836203eb99528b95bab61bdf3351f31f04a5187dcdf9fecf24ad11fccc06",
           "bytes": 20156,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -548,7 +550,7 @@
           "index": 16,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3931169",
-          "sha256": "7de6eeab7dccccb059d3b404d588caf7fd055e4865fe744bc2352032f8adad83",
+          "sha256": "e9f4e74b3a80007d850a129bf5a9457153dd17114c4502b1a9d01095fb98af76",
           "bytes": 20156,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -875,7 +877,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5468,
-          "text_file": "data/documents/P26V00002162/024.txt"
+          "text_file": "data/documents/P26V00002162/024.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 25,
@@ -887,7 +890,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5492,
-          "text_file": "data/documents/P26V00002162/025.txt"
+          "text_file": "data/documents/P26V00002162/025.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 26,
@@ -899,7 +903,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5478,
-          "text_file": "data/documents/P26V00002162/026.txt"
+          "text_file": "data/documents/P26V00002162/026.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 27,
@@ -911,7 +916,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5498,
-          "text_file": "data/documents/P26V00002162/027.txt"
+          "text_file": "data/documents/P26V00002162/027.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 28,
@@ -923,7 +929,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5518,
-          "text_file": "data/documents/P26V00002162/028.txt"
+          "text_file": "data/documents/P26V00002162/028.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 29,
@@ -935,7 +942,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5523,
-          "text_file": "data/documents/P26V00002162/029.txt"
+          "text_file": "data/documents/P26V00002162/029.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 30,
@@ -947,7 +955,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5518,
-          "text_file": "data/documents/P26V00002162/030.txt"
+          "text_file": "data/documents/P26V00002162/030.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 31,
@@ -959,7 +968,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5508,
-          "text_file": "data/documents/P26V00002162/031.txt"
+          "text_file": "data/documents/P26V00002162/031.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 32,
@@ -971,7 +981,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5534,
-          "text_file": "data/documents/P26V00002162/032.txt"
+          "text_file": "data/documents/P26V00002162/032.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 33,
@@ -983,7 +994,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5530,
-          "text_file": "data/documents/P26V00002162/033.txt"
+          "text_file": "data/documents/P26V00002162/033.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 34,
@@ -995,7 +1007,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5540,
-          "text_file": "data/documents/P26V00002162/034.txt"
+          "text_file": "data/documents/P26V00002162/034.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 35,
@@ -1007,7 +1020,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5552,
-          "text_file": "data/documents/P26V00002162/035.txt"
+          "text_file": "data/documents/P26V00002162/035.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 36,
@@ -1019,13 +1033,14 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 5508,
-          "text_file": "data/documents/P26V00002162/036.txt"
+          "text_file": "data/documents/P26V00002162/036.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 37,
           "label": "Vysvětlení, doplnění, změna zadávací dokumentace",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3962693",
-          "sha256": "4a73031cf37332b409ebd5f787eb07fe3b048030a06ac52f5f58bf3a970f29f9",
+          "sha256": "f22635d9983661fc84a4045e76483b55d6f0ac69abff9b88eddd95a85f870811",
           "bytes": 20174,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -1042,7 +1057,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/038.txt"
+          "text_file": "data/documents/P26V00002162/038.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 39,
@@ -1054,7 +1070,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/039.txt"
+          "text_file": "data/documents/P26V00002162/039.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 40,
@@ -1066,7 +1083,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/040.txt"
+          "text_file": "data/documents/P26V00002162/040.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 41,
@@ -1078,7 +1096,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/041.txt"
+          "text_file": "data/documents/P26V00002162/041.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 42,
@@ -1090,7 +1109,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/042.txt"
+          "text_file": "data/documents/P26V00002162/042.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 43,
@@ -1102,7 +1122,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/043.txt"
+          "text_file": "data/documents/P26V00002162/043.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 44,
@@ -1114,7 +1135,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/044.txt"
+          "text_file": "data/documents/P26V00002162/044.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 45,
@@ -1126,7 +1148,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/045.txt"
+          "text_file": "data/documents/P26V00002162/045.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 46,
@@ -1138,7 +1161,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/046.txt"
+          "text_file": "data/documents/P26V00002162/046.txt",
+          "status": "retained_from_previous_run"
         },
         {
           "index": 47,
@@ -1150,7 +1174,8 @@
           "transport": "jina",
           "text_available": true,
           "text_chars": 1679,
-          "text_file": "data/documents/P26V00002162/047.txt"
+          "text_file": "data/documents/P26V00002162/047.txt",
+          "status": "retained_from_previous_run"
         }
       ],
       "status": "ok",
@@ -1219,7 +1244,7 @@
           "index": 5,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3957927",
-          "sha256": "d2298df0b13f50543cc0c7c9e5c0e87e46243f30d4e8363b3aa8fa11dc6e79d5",
+          "sha256": "3f73c4fe2436b3e72667967bb2625ab2bc4cbb44d1bffbf1244c48f170aea45d",
           "bytes": 20293,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -1439,7 +1464,8 @@
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
           "text_available": false,
-          "text_chars": 0
+          "text_chars": 0,
+          "status": "retained_from_previous_run"
         }
       ],
       "status": "ok",
@@ -1574,7 +1600,8 @@
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
           "text_available": false,
-          "text_chars": 0
+          "text_chars": 0,
+          "status": "retained_from_previous_run"
         },
         {
           "index": 4,
@@ -1593,7 +1620,7 @@
           "index": 5,
           "label": "Smlouva, její změny a dodatky",
           "url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3918709",
-          "sha256": "0bef6ff12828ad7097c96e9f5d38e9cad53e13aa42d51feb4b16f6acd8222a5c",
+          "sha256": "6a20cd03b88a5be8324dd7542083a2f68bfd84fce16453bf91ad631f5111b2e0",
           "bytes": 20254,
           "content_type": "text/html; charset=UTF-8",
           "transport": "direct",
@@ -1622,7 +1649,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/restauratorske-prace-na-spodnich-castech-marianskeho-sloupu-v-lomnici-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
@@ -1656,7 +1683,7 @@
       "document_count_declared": null,
       "documents": [],
       "status": "page_error",
-      "error": "unbalanced parenthesis at position 11"
+      "error": "VU page unavailable via direct and proxy fallbacks: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.vhodne-uverejneni.cz/zakazka/karavanove-stani-koupaliste-lomnice-nad-popelkou"
     },
     {
       "source": "vhodne-uverejneni",
